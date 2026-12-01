@@ -29,6 +29,8 @@ description: >
 
     * `DIGITAL_RUBLE` - Цифровой рубль.
 
+    * `CERTIFICATE` - Оплата сертификатом.
+
 
   * Значения, если выбрана оплата при получении заказа (`"paymentType":
   "POSTPAID"`):
@@ -75,4 +77,5 @@ enum:
   - BNPL_TBYB
   - BNPL_TBC
   - DIGITAL_RUBLE
+  - CERTIFICATE
   - UNKNOWN
