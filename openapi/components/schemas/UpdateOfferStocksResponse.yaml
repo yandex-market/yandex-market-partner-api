@@ -1,0 +1,9 @@
+description: Результат приема обновлений остатков.
+type: object
+allOf:
+  - $ref: ./ApiResponse.yaml
+  - required:
+      - result
+    properties:
+      result:
+        $ref: ./UpdateOfferStocksResultDTO.yaml

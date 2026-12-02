@@ -1,0 +1,21 @@
+description: Отклоненное обновление остатка и причины отклонения.
+type: object
+required:
+  - offerId
+  - errors
+properties:
+  offerId:
+    $ref: ./ShopSku.yaml
+  campaignId:
+    $ref: ./CampaignId.yaml
+  partnerWarehouseId:
+    description: Идентификатор склада из отклоненного элемента, если был передан.
+    type: integer
+    format: int64
+  errors:
+    description: Причины отклонения элемента.
+    type: array
+    minItems: 1
+    uniqueItems: true
+    items:
+      $ref: ./ApiTypedErrorDTO.yaml

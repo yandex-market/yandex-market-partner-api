@@ -1,0 +1,70 @@
+post:
+  tags:
+    - stocks
+    - fbs
+    - dbs
+    - express
+  x-auth-scopes:
+    - all-methods
+    - offers-and-cards-management
+  x-allowed:
+    - seller
+    - market-yandex-go
+  x-resource-limit-config:
+    path: req.offers
+    none:
+      amount: 100000
+      period: minutes
+      period-duration: 1
+    medium:
+      amount: 100000
+      period: minutes
+      period-duration: 1
+  operationId: updateOfferStocks
+  summary: Передача остатков на складах и в группах складов
+  description: "{% include notitle [access](../../_auto/method_scopes/updateOfferStocks.md) %}\n\nПередает остатки товаров на самостоятельных складах и в группах складов. Оба типа обновлений можно передать в одном запросе.\n\nДля самостоятельного склада укажите `partnerWarehouseId`. Возьмите значение `result.warehouses[].id` из ответа метода [POST\_v3/businesses/{businessId}/warehouses](../../reference/warehouses/getPartnerWarehouses.md).\n\nДля группы складов укажите `campaignId` одного из ее магазинов. Остаток обновится на всех складах группы. Если указать `partnerWarehouseId` склада из группы, элемент отклоняется с кодом `GROUPED_WAREHOUSE`.\n\nВ `offerId` передавайте SKU товара так, как он указан в вашем каталоге. Например, `557722` и `0557722` — разные SKU.\n\nЕсли один товар указан несколько раз для одного склада, все конфликтующие элементы отклоняются. Это правило действует и для разных магазинов одной группы. Остальные элементы принимаются независимо.\n\nЕсли тело запроса или любой элемент `offers` не соответствует схеме запроса, метод отклоняет весь запрос с кодом `400`. Это относится, например, к отсутствующему `offerId`, отрицательному `count` и списку `offers` длиннее 2 000 элементов.\n\nЕсли запрос прошел проверку по схеме, ответ содержит только элементы, отклоненные при обработке, в `result.rejectedOffers`. Метод возвращает `200`, даже если отклонены все элементы. Например, если отправить только `SKU-2` из примера запроса, пример ответа показывает полное отклонение.\n\n{% note info \"Данные в каталоге обновляются не мгновенно\" %}\n\nОтвет подтверждает прием изменений в обработку. Остатки появятся в каталоге в течение нескольких минут. Для проверки используйте [POST\_v3/businesses/{businessId}/offers/stocks](../../reference/stocks/getStocksOnPartnerWarehouses.md) для самостоятельных складов и [POST\_v2/campaigns/{campaignId}/offers/stocks](../../reference/stocks/getStocks.md) для групп.\n\n{% endnote %}\n\n{% include notitle [limit](../../_auto/method_limits/updateOfferStocks.md) %}\n"
+  parameters:
+    - $ref: ../components/parameters/BusinessId.yaml
+  requestBody:
+    required: true
+    content:
+      application/json:
+        schema:
+          $ref: ../components/schemas/UpdateOfferStocksRequest.yaml
+        example:
+          offers:
+            - offerId: SKU-1
+              campaignId: 123456
+              count: 12
+            - offerId: SKU-1
+              partnerWarehouseId: 789
+              count: 4
+            - offerId: SKU-2
+              partnerWarehouseId: 789
+              count: 8
+  responses:
+    '200':
+      description: Результат приема остатков в обработку.
+      content:
+        application/json:
+          schema:
+            $ref: ../components/schemas/UpdateOfferStocksResponse.yaml
+          example:
+            status: OK
+            result:
+              rejectedOffers:
+                - offerId: SKU-2
+                  partnerWarehouseId: 789
+                  errors:
+                    - code: OFFER_NOT_FOUND
+                      message: Offer not found
+    '400':
+      $ref: ../components/responses/400.yaml
+    '401':
+      $ref: ../components/responses/401.yaml
+    '403':
+      $ref: ../components/responses/403.yaml
+    '420':
+      $ref: ../components/responses/420.yaml
+    '500':
+      $ref: ../components/responses/500.yaml

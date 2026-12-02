@@ -1,0 +1,9 @@
+description: Результат приема изменений цен в обработку.
+type: object
+allOf:
+  - $ref: ./ApiResponse.yaml
+  - required:
+      - result
+    properties:
+      result:
+        $ref: ./UpdateOfferPricesResultDTO.yaml

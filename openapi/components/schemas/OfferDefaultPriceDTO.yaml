@@ -4,13 +4,20 @@ description: >-
 type: object
 properties:
   minimumForBestseller:
-    description: "Минимальная цена товара для попадания в акцию «Бестселлеры Маркета». Подробнее об этом способе участия читайте [в Справке Маркета для продавцов](https://yandex.ru/support/marketplace/ru/marketing/promos/market/bestsellers#minimum).\n\nПередается в методе [POST\_v2/businesses/{businessId}/offer-prices/updates](../../reference/prices/updateBusinessPrices.md).\n"
+    description: "Минимальная цена товара для попадания в акцию «Бестселлеры Маркета». Подробнее об этом способе участия читайте [в Справке Маркета для продавцов](https://yandex.ru/support/marketplace/ru/marketing/promos/market/bestsellers#minimum).\n\nЧтобы установить минимум, передайте `price.minimumForBestseller` вместе с общей ценой товара методом [POST\_v3/businesses/{businessId}/offer-prices/update](../../reference/prices/updateOfferPrices.md).\n"
     type: number
     minimum: 0
     maximum: 100000000
     exclusiveMinimum: true
   excludedFromBestsellers:
-    description: "Признак того, что товар не попадает в акцию «Бестселлеры Маркета». Подробнее об акции читайте [в Справке Маркета для продавцов](https://yandex.ru/support2/marketplace/ru/marketing/promos/market/bestsellers).\n\nЕсли значение `true`, в методе [POST\_v2/businesses/{businessId}/offer-prices/updates](../../reference/prices/updateBusinessPrices.md) параметр `minimumForBestseller` игнорируется.\n"
+    description: >
+      Признак того, что товар не попадает в акцию «Бестселлеры Маркета».
+      Подробнее об акции читайте [в Справке Маркета для
+      продавцов](https://yandex.ru/support2/marketplace/ru/marketing/promos/market/bestsellers).
+
+
+      Если значение `true`, в ответе этого метода поле `minimumForBestseller`
+      отсутствует, даже если вы передали минимальную цену для товара.
     type: boolean
   value:
     description: Цена товара.

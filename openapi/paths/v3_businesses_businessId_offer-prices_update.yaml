@@ -1,0 +1,82 @@
+post:
+  tags:
+    - prices
+    - fby
+    - fbs
+    - dbs
+    - express
+    - laas
+  x-auth-scopes:
+    - all-methods
+    - pricing
+  x-allowed:
+    - seller
+    - market-yandex-go
+  x-resource-limit-config:
+    path: req.offers
+    none:
+      amount: 10000
+      period: minutes
+      period-duration: 1
+    medium:
+      amount: 10000
+      period: minutes
+      period-duration: 1
+  operationId: updateOfferPrices
+  summary: Установка общих цен и цен в отдельных магазинах
+  description: "{% include notitle [access](../../_auto/method_scopes/updateOfferPrices.md) %}\n\nУстанавливает общие цены товаров в кабинете и собственные цены отдельных магазинов. В одном запросе можно передать цены для разных магазинов и общие цены.\n\nДля общей цены не передавайте `campaignId` в элементе `offers`. Для собственной цены магазина укажите его `campaignId`. Для одного товара можно передать несколько элементов с разными целями обновления: общую цену и цены в разных магазинах.\n\nЕсли у элемента есть ошибки, все его изменения отклоняются. Остальные элементы принимаются независимо, в том числе другие цены того же товара. Ответ содержит только отклоненные элементы в `result.rejectedOffers` и возвращается с кодом `200`, даже если отклонены все элементы. Для каждого отклоненного элемента возвращается непустой список `errors` с кодами ошибок и, если есть, их описаниями.\n\nОшибки бизнес-проверок цены, НДС и доступности магазина возвращаются в `rejectedOffers`.\n\nЕсли магазин использует только общие цены, изменение его собственной цены отклоняется. Общие цены и цены других магазинов из того же запроса обрабатываются независимо. Если кабинет заблокирован из-за переноса магазина в другой кабинет, метод возвращает `423` для всего запроса. В этом случае ни один элемент не принимается в обработку.\n\n{% note info \"Данные в каталоге обновляются не мгновенно\" %}\n\nОтвет подтверждает прием изменений в обработку. Он не подтверждает, что цены уже применились. Это занимает до нескольких минут. Для проверки цены конкретных товаров используйте [POST\_v2/businesses/{businessId}/offer-prices](../../reference/prices/getDefaultPrices.md) или [POST\_v2/campaigns/{campaignId}/offer-prices](../../reference/prices/getPricesByOfferIds.md).\n\n{% endnote %}\n\n{% include notitle [limit](../../_auto/method_limits/updateOfferPrices.md) %}\n"
+  parameters:
+    - $ref: ../components/parameters/BusinessId.yaml
+  requestBody:
+    required: true
+    content:
+      application/json:
+        schema:
+          $ref: ../components/schemas/UpdateOfferPricesRequest.yaml
+        example:
+          offers:
+            - offerId: SKU-1
+              price:
+                value: 1000
+                currencyId: RUR
+                discountBase: 1200
+                minimumForBestseller: 950
+            - offerId: SKU-1
+              campaignId: 123456
+              price:
+                value: 1100
+                currencyId: RUR
+                vat: 14
+            - offerId: SKU-2
+              campaignId: 123456
+  responses:
+    '200':
+      description: Результат приема изменений. Принятые элементы в ответе не перечисляются.
+      content:
+        application/json:
+          schema:
+            $ref: ../components/schemas/UpdateOfferPricesResponse.yaml
+          example:
+            status: OK
+            result:
+              rejectedOffers:
+                - offerId: SKU-2
+                  campaignId: 123456
+                  errors:
+                    - code: OFFER_NOT_FOUND
+                      message: Offer not found
+    '400':
+      $ref: ../components/responses/400.yaml
+    '401':
+      $ref: ../components/responses/401.yaml
+    '403':
+      $ref: ../components/responses/403.yaml
+    '420':
+      $ref: ../components/responses/420.yaml
+    '423':
+      description: >-
+        Кабинет заблокирован на время переноса магазина в другой кабинет. Ни
+        один элемент не принят в обработку.
+      $ref: ../components/responses/423.yaml
+    '500':
+      $ref: ../components/responses/500.yaml

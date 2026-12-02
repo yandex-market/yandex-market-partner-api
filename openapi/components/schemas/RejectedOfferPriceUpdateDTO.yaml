@@ -1,0 +1,18 @@
+description: Отклоненное изменение цены для одного товара и одной цели обновления.
+type: object
+required:
+  - offerId
+  - errors
+properties:
+  offerId:
+    $ref: ./ShopSku.yaml
+  campaignId:
+    description: Магазин из отклоненного элемента запроса. Не возвращается для общей цены.
+    $ref: ./CampaignId.yaml
+  errors:
+    description: Причины отклонения элемента.
+    type: array
+    minItems: 1
+    uniqueItems: true
+    items:
+      $ref: ./ApiTypedErrorDTO.yaml

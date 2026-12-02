@@ -1,0 +1,34 @@
+description: >-
+  Обновление остатка товара. Укажите ровно один из параметров `campaignId` и
+  `partnerWarehouseId`.
+type: object
+required:
+  - offerId
+  - count
+properties:
+  offerId:
+    $ref: ./ShopSku.yaml
+  campaignId:
+    $ref: ./CampaignId.yaml
+  partnerWarehouseId:
+    description: Идентификатор склада.
+    type: integer
+    format: int64
+    minimum: 1
+  count:
+    description: Количество доступного товара. Передайте 0, чтобы обнулить остаток.
+    type: integer
+    format: int64
+    minimum: 0
+    maximum: 2000000000
+  updatedAt:
+    description: >
+      Дата и время, на которые указан остаток. Если параметр отсутствует,
+      используется текущее время.
+
+
+      Формат — ISO 8601 со смещением относительно UTC. Например,
+      `2026-11-23T12:00:00+03:00`. Укажите время не более чем на сутки раньше
+      или на час позже текущего.
+    type: string
+    format: date-time

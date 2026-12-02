@@ -4,7 +4,7 @@ properties:
   warehouseModel:
     $ref: ./BusinessWarehouseModelType.yaml
   onlyDefaultPrice:
-    description: "Управление ценами на товары:\n\n* `false` — можно установить цену, которая действует:\n  * во всех магазинах кабинета — [POST\_v2/businesses/{businessId}/offer-prices/updates](../../reference/prices/updateBusinessPrices.md);\n  * в конкретном магазине — [POST\_v2/campaigns/{campaignId}/offer-prices/updates](../../reference/prices/updatePrices.md).\n* `true` — можно установить только цену, которая действует во всех магазинах кабинета, — [POST\_v2/businesses/{businessId}/offer-prices/updates](../../reference/prices/updateBusinessPrices.md).\n"
+    description: "Определяет, какие цены можно установить методом [POST\_v3/businesses/{businessId}/offer-prices/update](../../reference/prices/updateOfferPrices.md).\n\n* `true` — только общую цену для всех магазинов. Передайте товар без `campaignId` в элементе `offers`\n* `false` — общую цену или цену отдельного магазина. Для общей цены опустите `campaignId`, для цены магазина укажите его `campaignId` в элементе `offers`\n"
     type: boolean
   currency:
     description: >-

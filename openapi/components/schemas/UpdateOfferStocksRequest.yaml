@@ -1,0 +1,14 @@
+description: Запрос на обновление остатков товаров.
+type: object
+required:
+  - offers
+properties:
+  offers:
+    description: >-
+      Изменения остатков. Каждый элемент задает остаток товара для одного склада
+      или группы.
+    type: array
+    minItems: 1
+    maxItems: 2000
+    items:
+      $ref: ./OfferStockUpdateDTO.yaml

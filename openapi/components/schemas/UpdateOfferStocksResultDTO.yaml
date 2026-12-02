@@ -1,0 +1,11 @@
+description: Отклоненные обновления остатков.
+type: object
+properties:
+  rejectedOffers:
+    description: Элементы запроса с ошибками. Поле отсутствует, если все элементы приняты.
+    type: array
+    minItems: 1
+    maxItems: 2000
+    nullable: true
+    items:
+      $ref: ./RejectedOfferStockUpdateDTO.yaml

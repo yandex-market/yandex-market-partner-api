@@ -1,0 +1,7 @@
+description: Цена со скидкой и дополнительными параметрами для выбранной цели обновления.
+type: object
+allOf:
+  - $ref: ./UpdateBusinessPricesDTO.yaml
+  - properties:
+      vat:
+        $ref: ./VatType.yaml

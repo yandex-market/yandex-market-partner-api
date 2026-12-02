@@ -163,6 +163,8 @@ paths:
     $ref: paths/v1_businesses_businessId_offers_documents_delete.yaml
   /v1/businesses/{businessId}/offers/documents:
     $ref: paths/v1_businesses_businessId_offers_documents.yaml
+  /v3/businesses/{businessId}/offer-prices/update:
+    $ref: paths/v3_businesses_businessId_offer-prices_update.yaml
   /v2/businesses/{businessId}/offer-prices/updates:
     $ref: paths/v2_businesses_businessId_offer-prices_updates.yaml
   /v2/campaigns/{campaignId}/offer-prices/updates:
@@ -187,6 +189,8 @@ paths:
     $ref: paths/v2_campaigns_campaignId_offers_stocks.yaml
   /v3/businesses/{businessId}/offers/stocks/update:
     $ref: paths/v3_businesses_businessId_offers_stocks_update.yaml
+  /v4/businesses/{businessId}/offers/stocks/update:
+    $ref: paths/v4_businesses_businessId_offers_stocks_update.yaml
   /v3/businesses/{businessId}/offers/stocks:
     $ref: paths/v3_businesses_businessId_offers_stocks.yaml
   /v2/delivery/services:
