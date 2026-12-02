@@ -6,7 +6,7 @@ required:
   - monthOfYear
 properties:
   campaignId:
-    $ref: ./CampaignId.yaml
+    $ref: ./AuthorizationCampaignId.yaml
   monthOfYear:
     description: Месяц, за который нужны закрывающие документы.
     $ref: ./ClosureDocumentsMonthOfYearDTO.yaml

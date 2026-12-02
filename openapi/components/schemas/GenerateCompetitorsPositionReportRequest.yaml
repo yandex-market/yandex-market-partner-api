@@ -7,7 +7,7 @@ required:
   - categoryId
 properties:
   businessId:
-    $ref: ./BusinessId.yaml
+    $ref: ./AuthorizationBusinessId.yaml
   categoryId:
     description: Идентификатор категории.
     type: integer

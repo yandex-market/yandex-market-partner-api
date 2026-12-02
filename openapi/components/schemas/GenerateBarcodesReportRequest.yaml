@@ -6,7 +6,7 @@ required:
   - barcodeFormat
 properties:
   campaignId:
-    $ref: ./CampaignId.yaml
+    $ref: ./AuthorizationCampaignId.yaml
   barcodeFormat:
     $ref: ./BarcodeFormatType.yaml
   barcodeOfferInfos:

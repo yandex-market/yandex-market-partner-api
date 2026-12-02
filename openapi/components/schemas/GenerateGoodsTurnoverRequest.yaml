@@ -5,7 +5,7 @@ required:
   - campaignId
 properties:
   campaignId:
-    $ref: ./CampaignId.yaml
+    $ref: ./AuthorizationCampaignId.yaml
   date:
     description: >
       Дата, за которую нужно рассчитать оборачиваемость. Если параметр не

@@ -7,7 +7,7 @@ required:
   - dateTo
 properties:
   campaignId:
-    $ref: ./CampaignId.yaml
+    $ref: ./AuthorizationCampaignId.yaml
   dateFrom:
     $ref: ./PeriodDateFrom.yaml
   dateTo:

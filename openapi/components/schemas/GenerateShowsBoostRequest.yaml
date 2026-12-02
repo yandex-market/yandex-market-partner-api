@@ -8,7 +8,7 @@ required:
   - attributionType
 properties:
   businessId:
-    $ref: ./BusinessId.yaml
+    $ref: ./AuthorizationBusinessId.yaml
   dateFrom:
     $ref: ./PeriodDateFrom.yaml
   dateTo:

@@ -2,7 +2,7 @@ description: Данные, необходимые для генерации от
 type: object
 properties:
   businessId:
-    $ref: ./BusinessId.yaml
+    $ref: ./AuthorizationBusinessId.yaml
   categoryIds:
     description: Фильтр по категориям на Маркете.
     type: array
@@ -15,4 +15,4 @@ properties:
       minimum: 0
       exclusiveMinimum: true
   campaignId:
-    $ref: ./CampaignId.yaml
+    $ref: ./AuthorizationCampaignId.yaml

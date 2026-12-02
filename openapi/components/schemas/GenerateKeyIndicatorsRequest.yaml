@@ -9,9 +9,9 @@ required:
   - detalizationLevel
 properties:
   businessId:
-    $ref: ./BusinessId.yaml
+    $ref: ./AuthorizationBusinessId.yaml
   campaignId:
-    $ref: ./CampaignId.yaml
+    $ref: ./AuthorizationCampaignId.yaml
   detalizationLevel:
     description: За какой период нужна детализация.
     $ref: ./KeyIndicatorsReportDetalizationLevelType.yaml

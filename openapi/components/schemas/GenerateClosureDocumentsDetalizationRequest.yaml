@@ -7,7 +7,7 @@ required:
   - contractType
 properties:
   campaignId:
-    $ref: ./CampaignId.yaml
+    $ref: ./AuthorizationCampaignId.yaml
   monthOfYear:
     description: Месяц, за который сформированы необходимые закрывающие документы.
     $ref: ./ClosureDocumentsMonthOfYearDTO.yaml

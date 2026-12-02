@@ -8,7 +8,7 @@ required:
   - dateTo
 properties:
   businessId:
-    $ref: ./BusinessId.yaml
+    $ref: ./AuthorizationBusinessId.yaml
   dateFrom:
     description: Начало периода, включительно.
     format: date

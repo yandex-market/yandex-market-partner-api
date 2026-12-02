@@ -8,7 +8,7 @@ required:
   - month
 properties:
   campaignId:
-    $ref: ./CampaignId.yaml
+    $ref: ./AuthorizationCampaignId.yaml
   year:
     $ref: ./Year.yaml
   month:

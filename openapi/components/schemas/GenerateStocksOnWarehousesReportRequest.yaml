@@ -14,7 +14,7 @@ properties:
 
 
       {% endnote %}
-    $ref: ./CampaignId.yaml
+    $ref: ./AuthorizationCampaignId.yaml
   businessId:
     description: >
       **Только для моделей DBS, FBS и Экспресс**
@@ -22,7 +22,7 @@ properties:
 
       Идентификатор кабинета, по магазинам которого нужно сформировать отчет
       (кроме моделей FBY и LaaS).
-    $ref: ./BusinessId.yaml
+    $ref: ./AuthorizationBusinessId.yaml
   warehouseIds:
     description: "Фильтр по идентификаторам складов (только модели FBY и LaaS). Чтобы узнать идентификатор, воспользуйтесь запросом [GET\_v2/warehouses](../../reference/warehouses/getFulfillmentWarehouses.md)."
     type: array

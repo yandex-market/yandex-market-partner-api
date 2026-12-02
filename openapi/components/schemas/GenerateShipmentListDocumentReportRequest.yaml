@@ -5,7 +5,7 @@ required:
   - campaignId
 properties:
   campaignId:
-    $ref: ./CampaignId.yaml
+    $ref: ./AuthorizationCampaignId.yaml
   shipmentId:
     description: |
       Идентификатор отгрузки.

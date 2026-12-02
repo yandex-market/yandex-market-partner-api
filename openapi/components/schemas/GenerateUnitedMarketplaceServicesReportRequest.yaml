@@ -6,7 +6,7 @@ required:
   - businessId
 properties:
   businessId:
-    $ref: ./BusinessId.yaml
+    $ref: ./AuthorizationBusinessId.yaml
   dateTimeFrom:
     description: |
       {% note warning "Параметр устарел и будет отключен 12.10.2026." %}

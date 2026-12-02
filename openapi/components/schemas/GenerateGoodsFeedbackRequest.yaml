@@ -5,4 +5,4 @@ required:
   - businessId
 properties:
   businessId:
-    $ref: ./BusinessId.yaml
+    $ref: ./AuthorizationBusinessId.yaml

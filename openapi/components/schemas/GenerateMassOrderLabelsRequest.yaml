@@ -6,7 +6,7 @@ required:
   - orderIds
 properties:
   businessId:
-    $ref: ./BusinessId.yaml
+    $ref: ./AuthorizationBusinessId.yaml
   orderIds:
     description: Список идентификаторов заказов.
     type: array
