@@ -4,6 +4,4 @@ name: reportId
 in: path
 required: true
 schema:
-  type: string
-  minLength: 1
-  maxLength: 255
+  $ref: ../schemas/ReportId.yaml

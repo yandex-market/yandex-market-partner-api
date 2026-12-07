@@ -1,0 +1,4 @@
+description: Идентификатор отчета или документа, полученный после запуска генерации.
+type: string
+minLength: 1
+maxLength: 255

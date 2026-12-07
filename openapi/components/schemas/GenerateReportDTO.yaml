@@ -5,8 +5,7 @@ required:
   - estimatedGenerationTime
 properties:
   reportId:
-    description: Идентификатор, который понадобится для отслеживания статуса генерации и получения готового отчета или документа.
-    type: string
+    $ref: ./ReportId.yaml
   estimatedGenerationTime:
     description: Ожидаемая продолжительность генерации в миллисекундах.
     type: integer
