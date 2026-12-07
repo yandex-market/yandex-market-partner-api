@@ -4,7 +4,6 @@ required:
   - type
   - serviceName
   - deliveryPartnerType
-  - dates
   - deliveryServiceId
 properties:
   id:
