@@ -4,16 +4,12 @@ required:
   - activeOffers
 properties:
   activeOffers:
-    description: >
+    description: |
       Количество товаров, которые участвуют или участвовали в акции.
-
 
       Не учитываются товары, которые были добавлены автоматически.
 
-
-      Об автоматическом и ручном добавлении товаров в акцию читайте [в Справке
-      Маркета для
-      продавцов](https://yandex.ru/support2/marketplace/ru/marketing/promos/market/index).
+      Об автоматическом и ручном добавлении товаров в акцию читайте [в Справке Маркета для продавцов](https://yandex.ru/support2/marketplace/ru/marketing/promos/market/index).
     type: integer
     format: int32
   potentialOffers:
@@ -24,10 +20,8 @@ properties:
     type: integer
     format: int32
   processing:
-    description: >
-      Есть ли изменения в ассортименте, которые еще не применились. Сохранение
-      изменений занимает некоторое время.
-
+    description: |
+      Есть ли изменения в ассортименте, которые еще не применились. Сохранение изменений занимает некоторое время.
 
       Параметр возвращается только для текущих и будущих акций.
     type: boolean

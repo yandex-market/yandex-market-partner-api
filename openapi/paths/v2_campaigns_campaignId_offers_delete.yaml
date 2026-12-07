@@ -24,36 +24,24 @@ post:
       period-duration: 1
   operationId: deleteCampaignOffers
   summary: Удаление товаров из ассортимента магазина
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/deleteCampaignOffers.md) %}
-
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/deleteCampaignOffers.md) %}
 
     Удаляет заданные товары из заданного магазина.
 
-
     {% note warning "Запрос удаляет товары из конкретного магазина" %}
 
-
-    На продажи в других магазинах и на наличие товара в общем каталоге он не
-    влияет.
-
+    На продажи в других магазинах и на наличие товара в общем каталоге он не влияет.
 
     {% endnote %}
 
-
     Товар не получится удалить, если он хранится на складах Маркета.
-
 
     **Пошаговые инструкции**
 
+    * [Удаление товаров из каталога](../../step-by-step/assortment-add-goods.md#deletion)
 
-    * [Удаление товаров из
-    каталога](../../step-by-step/assortment-add-goods.md#deletion)
-
-
-    {% include notitle
-    [limit](../../_auto/method_limits/deleteCampaignOffers.md) %}
+    {% include notitle [limit](../../_auto/method_limits/deleteCampaignOffers.md) %}
   parameters:
     - $ref: ../components/parameters/CampaignId.yaml
   requestBody:
@@ -64,9 +52,7 @@ post:
           $ref: ../components/schemas/DeleteCampaignOffersRequest.yaml
   responses:
     '200':
-      description: >-
-        Если удалось удалить не все товары, с ответом 200 вернется список тех,
-        что были в запросе, но остались в магазине.
+      description: Если удалось удалить не все товары, с ответом 200 вернется список тех, что были в запросе, но остались в магазине.
       content:
         application/json:
           schema:

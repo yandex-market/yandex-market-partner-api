@@ -25,26 +25,18 @@ post:
       period-duration: 1
   operationId: getOrderBusinessDocumentsInfo
   summary: Информация о документах
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/getOrderBusinessDocumentsInfo.md) %}
-
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/getOrderBusinessDocumentsInfo.md) %}
 
     Возвращает информацию о документах по идентификатору заказа.
 
-
     Получить данные можно после того, как заказ перейдет в статус `DELIVERED`.
-
 
     **Пошаговые инструкции**
 
+    * [Как получить информацию о документах](../../step-by-step/business-info.md#documents-info)
 
-    * [Как получить информацию о
-    документах](../../step-by-step/business-info.md#documents-info)
-
-
-    {% include notitle
-    [limit](../../_auto/method_limits/getOrderBusinessDocumentsInfo.md) %}
+    {% include notitle [limit](../../_auto/method_limits/getOrderBusinessDocumentsInfo.md) %}
   parameters:
     - $ref: ../components/parameters/CampaignId.yaml
     - $ref: ../components/parameters/OrderId.yaml
@@ -56,9 +48,8 @@ post:
           schema:
             $ref: ../components/schemas/GetBusinessDocumentsInfoResponse.yaml
     '400':
-      description: >
-        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с
-        заказами](../../concepts/error-codes#orders)
+      description: |
+        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с заказами](../../concepts/error-codes#orders)
       content:
         application/json:
           schema:

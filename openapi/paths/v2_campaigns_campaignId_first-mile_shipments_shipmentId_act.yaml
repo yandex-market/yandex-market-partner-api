@@ -35,9 +35,8 @@ get:
             type: string
             format: binary
     '400':
-      description: >
-        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с
-        отгрузками](../../concepts/error-codes#shipments)
+      description: |
+        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с отгрузками](../../concepts/error-codes#shipments)
       content:
         application/json:
           schema:

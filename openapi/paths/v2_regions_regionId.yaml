@@ -36,16 +36,12 @@ get:
       period-duration: 1
   operationId: searchRegionsById
   summary: Информация о регионе
-  description: >
-    {% include notitle [access](../../_auto/method_scopes/searchRegionsById.md)
-    %}
-
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/searchRegionsById.md) %}
 
     Возвращает информацию о регионе.
 
-
-    {% include notitle [limit](../../_auto/method_limits/searchRegionsById.md)
-    %}
+    {% include notitle [limit](../../_auto/method_limits/searchRegionsById.md) %}
   parameters:
     - $ref: ../components/parameters/RegionId.yaml
   responses:

@@ -25,14 +25,10 @@ post:
       period-duration: 1
   operationId: getGoodsStats
   summary: Отчет по товарам
-  description: >
+  description: |
     {% include notitle [access](../../_auto/method_scopes/getGoodsStats.md) %}
 
-
-    Возвращает подробный отчет по товарам, которые вы разместили на Маркете. С
-    помощью отчета вы можете узнать, например, об остатках на складе, об
-    условиях хранения ваших товаров и т. д.
-
+    Возвращает подробный отчет по товарам, которые вы разместили на Маркете. С помощью отчета вы можете узнать, например, об остатках на складе, об условиях хранения ваших товаров и т. д.
 
     {% include notitle [limit](../../_auto/method_limits/getGoodsStats.md) %}
   parameters:

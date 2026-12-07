@@ -89,10 +89,8 @@ get:
       required: false
       schema:
         $ref: ../components/schemas/ReturnType.yaml
-    - description: >
-        Начальная дата для фильтрации невыкупов или возвратов по дате
-        обновления.
-
+    - description: |
+        Начальная дата для фильтрации невыкупов или возвратов по дате обновления.
 
         Формат: `ГГГГ-ММ-ДД`.
       in: query
@@ -113,18 +111,14 @@ get:
       schema:
         type: string
         format: date
-    - description: >
+    - description: |
         {% note warning "Параметр устарел и будет отключен 12.10.2026." %}
-
 
         Вместо него используйте `fromDate`.
 
-
         {% endnote %}
 
-
-        Начальная дата для фильтрации невыкупов или возвратов по дате
-        обновления.
+        Начальная дата для фильтрации невыкупов или возвратов по дате обновления.
       deprecated: true
       x-deprecation-config:
         shutdown-date: '2026-10-12'

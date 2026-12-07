@@ -21,23 +21,16 @@ post:
     - seller
   operationId: getOrderUpdateOptions
   summary: Получение временных интервалов для изменения заказа
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/getOrderUpdateOptions.md) %}
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/getOrderUpdateOptions.md) %}
 
-
-    Возвращает список доступных интервалов для изменения даты и времени
-    курьерской доставки.
-
+    Возвращает список доступных интервалов для изменения даты и времени курьерской доставки.
 
     **Пошаговые инструкции**
 
-
     * [Изменить заказ](../../step-by-step/laas-order.md#change)
 
-
-    {% include notitle
-    [limit](../../_auto/method_limits/getOrderUpdateOptions.md) %}
+    {% include notitle [limit](../../_auto/method_limits/getOrderUpdateOptions.md) %}
   parameters:
     - $ref: ../components/parameters/CampaignId.yaml
   requestBody:

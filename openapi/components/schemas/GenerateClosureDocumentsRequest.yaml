@@ -11,12 +11,10 @@ properties:
     description: Месяц, за который нужны закрывающие документы.
     $ref: ./ClosureDocumentsMonthOfYearDTO.yaml
   contractTypes:
-    description: >
+    description: |
       Типы договоров, по которым нужны закрывающие документы.
 
-
-      Если их не указать, вернется архив с документами по всем найденным
-      договорам.
+      Если их не указать, вернется архив с документами по всем найденным договорам.
     type: array
     uniqueItems: true
     minItems: 1

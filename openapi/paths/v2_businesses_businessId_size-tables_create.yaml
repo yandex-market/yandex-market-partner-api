@@ -35,32 +35,23 @@ post:
           $ref: ../components/schemas/CreateSizeTablesRequest.yaml
   responses:
     '200':
-      description: >
+      description: |
         Результаты создания таблиц в порядке запроса.
 
-
-        Если хотя бы одну таблицу не удалось создать, поле `status` принимает
-        значение `ERROR`.
-
+        Если хотя бы одну таблицу не удалось создать, поле `status` принимает значение `ERROR`.
         Остальные таблицы при этом обрабатываются и сохраняются.
       content:
         application/json:
           schema:
             $ref: ../components/schemas/CreateSizeTablesResponse.yaml
     '400':
-      description: >
-        Запрос содержит неправильные данные, ни одна таблица не создается.
-        [Подробнее об ошибке](../../concepts/error-codes.md#400)
-
+      description: |
+        Запрос содержит неправильные данные, ни одна таблица не создается. [Подробнее об ошибке](../../concepts/error-codes.md#400)
 
         Коды ошибок:
 
-
-        * `BAD_REQUEST` — запрос не соответствует описанию метода: например,
-        превышено количество таблиц, строк или ячеек.
-
-        * `UNKNOWN_SIZE_PARAMETER` — у одной из таблиц `sizeParameterId` не из
-        списка допустимых значений.
+        * `BAD_REQUEST` — запрос не соответствует описанию метода: например, превышено количество таблиц, строк или ячеек.
+        * `UNKNOWN_SIZE_PARAMETER` — у одной из таблиц `sizeParameterId` не из списка допустимых значений.
       content:
         application/json:
           schema:

@@ -20,17 +20,12 @@ put:
       period-duration: 1
   operationId: setOrderDeliveryDate
   summary: Изменение даты доставки заказа
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/setOrderDeliveryDate.md) %}
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/setOrderDeliveryDate.md) %}
 
+    Метод изменяет дату доставки заказа в статусе `PROCESSING` или `DELIVERY`. Для заказов с другими статусами дату доставки изменить нельзя.
 
-    Метод изменяет дату доставки заказа в статусе `PROCESSING` или `DELIVERY`.
-    Для заказов с другими статусами дату доставки изменить нельзя.
-
-
-    {% include notitle
-    [limit](../../_auto/method_limits/setOrderDeliveryDate.md) %}
+    {% include notitle [limit](../../_auto/method_limits/setOrderDeliveryDate.md) %}
   parameters:
     - $ref: ../components/parameters/CampaignId.yaml
     - $ref: ../components/parameters/OrderId.yaml
@@ -48,9 +43,8 @@ put:
           schema:
             $ref: ../components/schemas/EmptyApiResponse.yaml
     '400':
-      description: >
-        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с
-        заказами](../../concepts/error-codes#orders)
+      description: |
+        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с заказами](../../concepts/error-codes#orders)
       content:
         application/json:
           schema:

@@ -8,9 +8,8 @@ allOf:
           Цена.
         $ref: ./GetPriceWithDiscountDTO.yaml
       purchasePrice:
-        description: >
-          Себестоимость — затраты на самостоятельное производство товара или
-          закупку у производителя или поставщиков.
+        description: |
+          Себестоимость — затраты на самостоятельное производство товара или закупку у производителя или поставщиков.
         $ref: ./GetPriceDTO.yaml
       additionalExpenses:
         description: |
@@ -44,13 +43,9 @@ allOf:
         type: boolean
       groupId:
         type: string
-        description: >
+        description: |
           Идентификатор группы товаров.
 
+          У товаров, которые объединены в одну группу, будет одинаковый идентификатор.
 
-          У товаров, которые объединены в одну группу, будет одинаковый
-          идентификатор.
-
-
-          [Как объединить товары на
-          карточке](../../step-by-step/assortment-add-goods.md#combine-variants)
+          [Как объединить товары на карточке](../../step-by-step/assortment-add-goods.md#combine-variants)

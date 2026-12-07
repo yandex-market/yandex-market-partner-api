@@ -9,9 +9,7 @@ properties:
     description: Название группы складов.
     type: string
   mainWarehouse:
-    description: >-
-      Склад, идентификатор которого нужно использовать для передачи остатков по
-      всей группе.
+    description: Склад, идентификатор которого нужно использовать для передачи остатков по всей группе.
     $ref: ./WarehouseDTO.yaml
   warehouses:
     description: Список складов, входящих в группу.

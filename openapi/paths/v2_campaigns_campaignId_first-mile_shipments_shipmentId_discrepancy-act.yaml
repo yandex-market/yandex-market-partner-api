@@ -22,16 +22,12 @@ get:
       period-duration: 1
   operationId: downloadShipmentDiscrepancyAct
   summary: Получение акта расхождений
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/downloadShipmentDiscrepancyAct.md) %}
-
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/downloadShipmentDiscrepancyAct.md) %}
 
     Возвращает акт расхождений для заданной отгрузки.
 
-
-    {% include notitle
-    [limit](../../_auto/method_limits/downloadShipmentDiscrepancyAct.md) %}
+    {% include notitle [limit](../../_auto/method_limits/downloadShipmentDiscrepancyAct.md) %}
   parameters:
     - $ref: ../components/parameters/CampaignId.yaml
     - $ref: ../components/parameters/ShipmentId-3.yaml

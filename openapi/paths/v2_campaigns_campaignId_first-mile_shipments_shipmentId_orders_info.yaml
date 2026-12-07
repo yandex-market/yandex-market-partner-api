@@ -22,17 +22,12 @@ get:
       period-duration: 1
   operationId: getShipmentOrdersInfo
   summary: Получение информации о возможности печати ярлыков
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/getShipmentOrdersInfo.md) %}
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/getShipmentOrdersInfo.md) %}
 
+    Возвращает информацию о возможности печати ярлыков-наклеек для заказов в отгрузке.
 
-    Возвращает информацию о возможности печати ярлыков-наклеек для заказов в
-    отгрузке.
-
-
-    {% include notitle
-    [limit](../../_auto/method_limits/getShipmentOrdersInfo.md) %}
+    {% include notitle [limit](../../_auto/method_limits/getShipmentOrdersInfo.md) %}
   parameters:
     - $ref: ../components/parameters/CampaignId.yaml
     - $ref: ../components/parameters/ShipmentId-3.yaml

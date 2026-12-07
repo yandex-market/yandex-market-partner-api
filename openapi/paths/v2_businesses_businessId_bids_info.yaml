@@ -40,9 +40,7 @@ post:
           $ref: ../components/schemas/GetBidsInfoRequest.yaml
   responses:
     '200':
-      description: >-
-        Значения ставок для заданных товаров. В ответ попадают только товары, на
-        которые установлены ставки.
+      description: Значения ставок для заданных товаров. В ответ попадают только товары, на которые установлены ставки.
       content:
         application/json:
           schema:

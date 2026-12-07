@@ -36,13 +36,10 @@ properties:
     description: Пункт вывоза.
     $ref: ./LogisticPickupPointDTO.yaml
   pickupTillDate:
-    description: >
+    description: |
       Дата, до которой можно забрать товар.
 
-
-      Только для невыкупов и возвратов в логистическом статусе
-      `READY_FOR_PICKUP`.
-
+      Только для невыкупов и возвратов в логистическом статусе `READY_FOR_PICKUP`.
 
       Формат даты: ISO 8601 со смещением относительно UTC.
     type: string

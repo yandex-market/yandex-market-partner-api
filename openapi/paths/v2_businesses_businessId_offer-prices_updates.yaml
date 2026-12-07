@@ -46,9 +46,8 @@ post:
           schema:
             $ref: ../components/schemas/EmptyApiResponse.yaml
     '400':
-      description: >
-        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с
-        ценами](../../concepts/error-codes#prices)
+      description: |
+        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с ценами](../../concepts/error-codes#prices)
       content:
         application/json:
           schema:

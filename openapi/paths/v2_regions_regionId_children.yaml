@@ -36,17 +36,12 @@ get:
       period-duration: 1
   operationId: searchRegionChildren
   summary: Информация о дочерних регионах
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/searchRegionChildren.md) %}
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/searchRegionChildren.md) %}
 
+    Возвращает информацию о регионах, являющихся дочерними по отношению к региону, идентификатор которого указан в запросе.
 
-    Возвращает информацию о регионах, являющихся дочерними по отношению к
-    региону, идентификатор которого указан в запросе.
-
-
-    {% include notitle
-    [limit](../../_auto/method_limits/searchRegionChildren.md) %}
+    {% include notitle [limit](../../_auto/method_limits/searchRegionChildren.md) %}
   parameters:
     - $ref: ../components/parameters/RegionId.yaml
     - $ref: ../components/parameters/AliasedPageToken.yaml

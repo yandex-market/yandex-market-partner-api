@@ -1,14 +1,10 @@
 type: object
 properties:
   offerIds:
-    description: >
+    description: |
       Идентификаторы товаров, информация о которых нужна.
-
       <br><br>
-
-      ⚠️ Не используйте это поле одновременно с фильтрами по статусам карточек,
-      категориям, брендам или тегам. Если вы хотите воспользоваться фильтрами,
-      оставьте поле пустым.
+      ⚠️ Не используйте это поле одновременно с фильтрами по статусам карточек, категориям, брендам или тегам. Если вы хотите воспользоваться фильтрами, оставьте поле пустым.
     type: array
     maxItems: 200
     uniqueItems: true
@@ -17,12 +13,10 @@ properties:
     items:
       $ref: ./ShopSku.yaml
   cardStatuses:
-    description: >
+    description: |
       Фильтр по статусам карточек.
 
-
-      [Что такое карточка
-      товара](https://yandex.ru/support/marketplace/assortment/content/index.html)
+      [Что такое карточка товара](https://yandex.ru/support/marketplace/assortment/content/index.html)
     type: array
     uniqueItems: true
     nullable: true
@@ -39,12 +33,9 @@ properties:
     items:
       $ref: ./CategoryId.yaml
   withRecommendations:
-    description: >
-      Возвращать ли список рекомендаций к заполнению карточки и средний рейтинг
-      карточки у товаров той категории, которая указана в `marketCategoryId`.
+    description: |
+      Возвращать ли список рекомендаций к заполнению карточки и средний рейтинг карточки у товаров той категории, которая указана в `marketCategoryId`.
 
-
-      Значение по умолчанию: `false`. Если информация нужна, передайте значение
-      `true`.
+      Значение по умолчанию: `false`. Если информация нужна, передайте значение `true`.
     type: boolean
     default: false

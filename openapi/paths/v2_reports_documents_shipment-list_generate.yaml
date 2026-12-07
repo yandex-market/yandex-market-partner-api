@@ -32,9 +32,7 @@ post:
           $ref: ../components/schemas/GenerateShipmentListDocumentReportRequest.yaml
   responses:
     '200':
-      description: >-
-        В ответ приходит идентификатор, который позволяет узнавать статус
-        генерации и скачать готовый документ.
+      description: В ответ приходит идентификатор, который позволяет узнавать статус генерации и скачать готовый документ.
       content:
         application/json:
           schema:

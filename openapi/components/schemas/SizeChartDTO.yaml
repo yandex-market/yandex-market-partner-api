@@ -7,9 +7,7 @@ required:
   - sizes
 properties:
   sizeChartId:
-    description: >-
-      Идентификатор размерной сетки или обмера. У сеток и обмеров общее
-      пространство идентификаторов.
+    description: Идентификатор размерной сетки или обмера. У сеток и обмеров общее пространство идентификаторов.
     type: integer
     format: int64
   sizeChartName:

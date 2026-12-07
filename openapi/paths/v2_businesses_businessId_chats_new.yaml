@@ -23,27 +23,19 @@ post:
       period-duration: 1
   operationId: createChat
   summary: Создание нового чата с покупателем
-  description: >
+  description: |
     {% include notitle [access](../../_auto/method_scopes/createChat.md) %}
 
-
-    Создает новый чат с покупателем и возвращает информацию о нем или созданном
-    ранее.
-
+    Создает новый чат с покупателем и возвращает информацию о нем или созданном ранее.
 
     Типы чатов, которые может начать продавец:
 
-
     * по заказам;
-
     * по возвратам (доступны только для FBY-, FBS- и Экспресс-магазинов).
-
 
     **Пошаговые инструкции**
 
-
     * [Начать чат с покупателем](../../step-by-step/chats.md#create)
-
 
     {% include notitle [limit](../../_auto/method_limits/createChat.md) %}
   parameters:

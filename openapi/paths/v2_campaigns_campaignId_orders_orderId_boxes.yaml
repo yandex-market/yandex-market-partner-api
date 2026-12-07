@@ -34,17 +34,15 @@ put:
           $ref: ../components/schemas/SetOrderBoxLayoutRequest.yaml
   responses:
     '200':
-      description: >
-        В ответ придет переданная раскладка с идентификаторами коробок — они
-        понадобятся для запроса ярлыков.
+      description: |
+        В ответ придет переданная раскладка с идентификаторами коробок — они понадобятся для запроса ярлыков.
       content:
         application/json:
           schema:
             $ref: ../components/schemas/SetOrderBoxLayoutResponse.yaml
     '400':
-      description: >
-        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с
-        заказами](../../concepts/error-codes#orders)
+      description: |
+        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с заказами](../../concepts/error-codes#orders)
       content:
         application/json:
           schema:

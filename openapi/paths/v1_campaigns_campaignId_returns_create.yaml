@@ -36,9 +36,8 @@ post:
           schema:
             $ref: ../components/schemas/CreateReturnResponse.yaml
     '400':
-      description: >
-        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с
-        заказами](../../concepts/error-codes#orders)
+      description: |
+        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с заказами](../../concepts/error-codes#orders)
       content:
         application/json:
           schema:

@@ -40,9 +40,8 @@ post:
           schema:
             $ref: ../components/schemas/UpdatePromoOffersResponse.yaml
     '400':
-      description: >
-        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с
-        акциями](../../concepts/error-codes#promos)
+      description: |
+        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с акциями](../../concepts/error-codes#promos)
       content:
         application/json:
           schema:

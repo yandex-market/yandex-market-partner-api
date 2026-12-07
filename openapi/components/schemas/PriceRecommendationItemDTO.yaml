@@ -7,9 +7,7 @@ properties:
   campaignId:
     $ref: ./CampaignId.yaml
   price:
-    description: >
-      Рекомендованная цена товара. Чтобы продвижение хорошо работало, цена
-      товара должна быть не выше этого значения. [Подробно о рекомендованных
-      ценах](https://yandex.ru/support/marketplace/marketing/campaigns.html#prices)
+    description: |
+      Рекомендованная цена товара. Чтобы продвижение хорошо работало, цена товара должна быть не выше этого значения. [Подробно о рекомендованных ценах](https://yandex.ru/support/marketplace/marketing/campaigns.html#prices)
     type: number
     minimum: 1

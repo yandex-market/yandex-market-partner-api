@@ -10,10 +10,8 @@ properties:
     items:
       $ref: ./UpdateOfferMappingDTO.yaml
   onlyPartnerMediaContent:
-    description: >
+    description: |
       Будут ли использоваться только переданные вами данные о товарах.
 
-
-      Значение по умолчанию: `false`. Чтобы удалить данные, которые добавил
-      Маркет, передайте значение `true`.
+      Значение по умолчанию: `false`. Чтобы удалить данные, которые добавил Маркет, передайте значение `true`.
     type: boolean

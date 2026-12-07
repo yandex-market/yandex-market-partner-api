@@ -10,6 +10,4 @@ properties:
     $ref: ./DocumentErrorCodeType.yaml
   message:
     type: string
-    description: >-
-      Описание ошибки для человека. Для обработки ошибки используйте поле
-      `code`.
+    description: Описание ошибки для человека. Для обработки ошибки используйте поле `code`.

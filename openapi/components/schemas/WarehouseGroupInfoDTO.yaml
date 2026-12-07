@@ -1,12 +1,9 @@
-description: >
+description: |
   Информация о группе, к которой принадлежит склад.
-
 
   Возвращается только для складов в группах.
 
-
-  [Что такое группы складов и зачем они
-  нужны](https://yandex.ru/support/marketplace/assortment/operations/stocks.html#unified-stocks)
+  [Что такое группы складов и зачем они нужны](https://yandex.ru/support/marketplace/assortment/operations/stocks.html#unified-stocks)
 type: object
 required:
   - name

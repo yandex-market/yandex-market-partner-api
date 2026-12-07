@@ -24,19 +24,14 @@ post:
       period-duration: 1
   operationId: deleteOffers
   summary: Удаление товаров из каталога
-  description: >
+  description: |
     {% include notitle [access](../../_auto/method_scopes/deleteOffers.md) %}
-
 
     Удаляет товары из каталога.
 
-
     **Пошаговые инструкции**
 
-
-    * [Удаление товаров из
-    каталога](../../step-by-step/assortment-add-goods.md#deletion)
-
+    * [Удаление товаров из каталога](../../step-by-step/assortment-add-goods.md#deletion)
 
     {% include notitle [limit](../../_auto/method_limits/deleteOffers.md) %}
   parameters:
@@ -49,9 +44,7 @@ post:
           $ref: ../components/schemas/DeleteOffersRequest.yaml
   responses:
     '200':
-      description: >-
-        Если удалось удалить не все товары, с ответом 200 вернется список тех,
-        что были в запросе, но остались в магазине.
+      description: Если удалось удалить не все товары, с ответом 200 вернется список тех, что были в запросе, но остались в магазине.
       content:
         application/json:
           schema:

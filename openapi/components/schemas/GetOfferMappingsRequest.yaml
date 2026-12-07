@@ -10,12 +10,10 @@ properties:
     items:
       $ref: ./ShopSku.yaml
   cardStatuses:
-    description: >
+    description: |
       Фильтр по статусам карточек.
 
-
-      [Что такое карточка
-      товара](https://yandex.ru/support/marketplace/assortment/content/index.html)
+      [Что такое карточка товара](https://yandex.ru/support/marketplace/assortment/content/index.html)
     type: array
     nullable: true
     minItems: 1
@@ -50,11 +48,8 @@ properties:
     items:
       type: string
   archived:
-    description: >
+    description: |
       Фильтр по нахождению в архиве.
 
-
-      Передайте `true`, чтобы получить товары, находящиеся в архиве. Если фильтр
-      не заполнен или передано `false`, в ответе возвращаются товары, не
-      находящиеся в архиве.
+      Передайте `true`, чтобы получить товары, находящиеся в архиве. Если фильтр не заполнен или передано `false`, в ответе возвращаются товары, не находящиеся в архиве.
     type: boolean

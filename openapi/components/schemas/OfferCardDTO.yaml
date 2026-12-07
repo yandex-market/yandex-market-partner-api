@@ -1,10 +1,7 @@
-description: >
+description: |
   Информация о состоянии карточки товара.
 
-
-  Если поле `mapping` отсутствует в ответе, Маркет еще не успел обработать
-  информацию о товаре. Чтобы определить категорию такого товара, повторите
-  запрос через несколько минут.
+  Если поле `mapping` отсутствует в ответе, Маркет еще не успел обработать информацию о товаре. Чтобы определить категорию такого товара, повторите запрос через несколько минут.
 type: object
 required:
   - offerId
@@ -30,29 +27,22 @@ properties:
     type: integer
     format: int32
   averageContentRating:
-    description: >
-      Средний рейтинг карточки у товаров той категории, которая указана в
-      `marketCategoryId`.
+    description: |
+      Средний рейтинг карточки у товаров той категории, которая указана в `marketCategoryId`.
 
-
-      Возвращается, только если параметр `withRecommendations` имеет значение
-      `true`.
+      Возвращается, только если параметр `withRecommendations` имеет значение `true`.
     type: integer
     format: int32
   contentRatingStatus:
     description: Статус вычисления рейтинга карточки и рекомендаций.
     $ref: ./OfferCardContentStatusType.yaml
   recommendations:
-    description: >
+    description: |
       Список рекомендаций к заполнению карточки.
 
+      Возвращается, только если параметр `withRecommendations` имеет значение `true`.
 
-      Возвращается, только если параметр `withRecommendations` имеет значение
-      `true`.
-
-
-      Рекомендации Маркета помогают заполнять карточку так, чтобы покупателям
-      было проще найти ваш товар и решиться на покупку.
+      Рекомендации Маркета помогают заполнять карточку так, чтобы покупателям было проще найти ваш товар и решиться на покупку.
     type: array
     nullable: true
     minItems: 1
@@ -60,16 +50,12 @@ properties:
       $ref: ./OfferCardRecommendationDTO.yaml
   groupId:
     type: string
-    description: >
+    description: |
       Идентификатор группы товаров.
 
+      У товаров, которые объединены в одну группу, будет одинаковый идентификатор.
 
-      У товаров, которые объединены в одну группу, будет одинаковый
-      идентификатор.
-
-
-      [Как объединить товары на
-      карточке](../../step-by-step/assortment-add-goods.md#combine-variants)
+      [Как объединить товары на карточке](../../step-by-step/assortment-add-goods.md#combine-variants)
   errors:
     description: Ошибки в контенте, препятствующие размещению товара на витрине.
     type: array
@@ -78,9 +64,7 @@ properties:
     items:
       $ref: ./OfferErrorDTO.yaml
   warnings:
-    description: >-
-      Связанные с контентом предупреждения, не препятствующие размещению товара
-      на витрине.
+    description: Связанные с контентом предупреждения, не препятствующие размещению товара на витрине.
     type: array
     nullable: true
     minItems: 1

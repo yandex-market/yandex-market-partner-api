@@ -34,13 +34,10 @@ post:
           $ref: ../components/schemas/CreateDocumentsRequest.yaml
   responses:
     '200':
-      description: >
+      description: |
         Документы, созданные этим запросом, и ошибки создания.
 
-
-        Если хотя бы один документ не удалось создать, поле `status` принимает
-        значение `ERROR`. Остальные
-
+        Если хотя бы один документ не удалось создать, поле `status` принимает значение `ERROR`. Остальные
         документы при этом обрабатываются.
       content:
         application/json:

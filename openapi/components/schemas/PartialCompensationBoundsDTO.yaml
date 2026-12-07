@@ -1,6 +1,5 @@
-description: >
-  Пределы суммы частичной компенсации. Используется только в элементе с
-  `decisionType` = `PARTIAL_MONEY_REFUND`.
+description: |
+  Пределы суммы частичной компенсации. Используется только в элементе с `decisionType` = `PARTIAL_MONEY_REFUND`.
 type: object
 required:
   - minAmount
@@ -12,8 +11,6 @@ properties:
   maxAmount:
     $ref: ./BasePriceDTO.yaml
   maxPercent:
-    description: >-
-      Верхний предел доли суммы позиции, которую можно компенсировать (в
-      процентах).
+    description: Верхний предел доли суммы позиции, которую можно компенсировать (в процентах).
     type: integer
     format: int64

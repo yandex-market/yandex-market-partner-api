@@ -25,57 +25,37 @@ post:
       period-duration: 1
   operationId: getGoodsFeedbackComments
   summary: Получение комментариев к отзыву
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/getGoodsFeedbackComments.md) %}
-
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/getGoodsFeedbackComments.md) %}
 
     Возвращает комментарии к отзыву, кроме:
 
       * тех, которые удалили пользователи или Маркет;
       * комментариев к удаленным отзывам.
 
-    Идентификатор родительского комментария `parentId` возвращается только для
-    ответов на другие комментарии, но не для ответов на отзывы.
-
+    Идентификатор родительского комментария `parentId` возвращается только для ответов на другие комментарии, но не для ответов на отзывы.
 
     {% if audience == "partner" %}
 
-
     {% note tip "Вы также можете настроить API-уведомления" %}
 
-
-    Маркет отправит вам
-    [запрос](../../push-notifications/reference/sendNotification.md), когда
-    появится новый комментарий. А полную информацию о нем можно получить с
-    помощью этого метода.
-
+    Маркет отправит вам [запрос](../../push-notifications/reference/sendNotification.md), когда появится новый комментарий. А полную информацию о нем можно получить с помощью этого метода.
 
     [{#T}](../../push-notifications/index.md)
 
-
     {% endnote %}
-
 
     {% endif %}
 
-
     Результаты возвращаются постранично.
 
-
-    Комментарии расположены в порядке публикации, поэтому вы можете передавать
-    определенный идентификатор страницы в `pageToken`, если вы получали его
-    ранее.
-
+    Комментарии расположены в порядке публикации, поэтому вы можете передавать определенный идентификатор страницы в `pageToken`, если вы получали его ранее.
 
     **Пошаговые инструкции**
 
-
     * [Отзывы о товарах](../../step-by-step/goods-feedback.md)
 
-
-    {% include notitle
-    [limit](../../_auto/method_limits/getGoodsFeedbackComments.md) %}
+    {% include notitle [limit](../../_auto/method_limits/getGoodsFeedbackComments.md) %}
   parameters:
     - $ref: ../components/parameters/BusinessId.yaml
     - $ref: ../components/parameters/AliasedPageToken.yaml

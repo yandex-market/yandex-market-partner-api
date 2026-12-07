@@ -36,17 +36,12 @@ get:
       period-duration: 1
   operationId: getCampaignSettings
   summary: Настройки магазина
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/getCampaignSettings.md) %}
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/getCampaignSettings.md) %}
 
+    Возвращает информацию о настройках магазина, идентификатор которого указан в запросе.
 
-    Возвращает информацию о настройках магазина, идентификатор которого указан в
-    запросе.
-
-
-    {% include notitle [limit](../../_auto/method_limits/getCampaignSettings.md)
-    %}
+    {% include notitle [limit](../../_auto/method_limits/getCampaignSettings.md) %}
   parameters:
     - $ref: ../components/parameters/CampaignId.yaml
   responses:

@@ -19,23 +19,14 @@ post:
       period-duration: 1
   operationId: setOrderDeliveryTrackCode
   summary: Передача трек‑номера посылки
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/setOrderDeliveryTrackCode.md) %}
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/setOrderDeliveryTrackCode.md) %}
 
+    Передает Маркету трек‑номер, по которому покупатель может отследить посылку со своим заказом через службу доставки. Если покупатели смогут узнать, на каком этапе доставки находятся их заказы, доверие покупателей к вашему магазину может возрасти.
 
-    Передает Маркету трек‑номер, по которому покупатель может отследить посылку
-    со своим заказом через службу доставки. Если покупатели смогут узнать, на
-    каком этапе доставки находятся их заказы, доверие покупателей к вашему
-    магазину может возрасти.
+    Передать трек‑номер можно, только если заказ находится в статусе `PROCESSING`, `DELIVERY` или `PICKUP`.
 
-
-    Передать трек‑номер можно, только если заказ находится в статусе
-    `PROCESSING`, `DELIVERY` или `PICKUP`.
-
-
-    {% include notitle
-    [limit](../../_auto/method_limits/setOrderDeliveryTrackCode.md) %}
+    {% include notitle [limit](../../_auto/method_limits/setOrderDeliveryTrackCode.md) %}
   parameters:
     - $ref: ../components/parameters/CampaignId.yaml
     - $ref: ../components/parameters/OrderId.yaml
@@ -47,17 +38,14 @@ post:
           $ref: ../components/schemas/SetOrderDeliveryTrackCodeRequest.yaml
   responses:
     '200':
-      description: >-
-        Трек‑номер посылки и идентификатор службы доставки были успешно
-        переданы.
+      description: Трек‑номер посылки и идентификатор службы доставки были успешно переданы.
       content:
         application/json:
           schema:
             $ref: ../components/schemas/EmptyApiResponse.yaml
     '400':
-      description: >
-        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с
-        заказами](../../concepts/error-codes#orders)
+      description: |
+        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с заказами](../../concepts/error-codes#orders)
       content:
         application/json:
           schema:

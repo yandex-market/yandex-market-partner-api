@@ -35,9 +35,8 @@ put:
           $ref: ../components/schemas/PutSkuBidsRequest.yaml
   responses:
     '200':
-      description: >
-        Все получилось: ставки установлены или обновлены. Если нужно, добавлены
-        новые товары и запущена кампания.
+      description: |
+        Все получилось: ставки установлены или обновлены. Если нужно, добавлены новые товары и запущена кампания.
       content:
         application/json:
           schema:

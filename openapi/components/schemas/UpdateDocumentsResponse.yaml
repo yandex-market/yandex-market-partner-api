@@ -1,7 +1,5 @@
 type: object
-description: >-
-  Ответ на обновление документов. Если ошибок нет, поле `result` не
-  возвращается.
+description: Ответ на обновление документов. Если ошибок нет, поле `result` не возвращается.
 allOf:
   - $ref: ./ApiResponse.yaml
   - properties:

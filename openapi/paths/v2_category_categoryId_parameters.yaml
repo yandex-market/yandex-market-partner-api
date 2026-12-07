@@ -38,9 +38,8 @@ post:
           schema:
             $ref: ../components/schemas/GetCategoryContentParametersResponse.yaml
     '400':
-      description: >
-        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с
-        категориями](../../concepts/error-codes#categories)
+      description: |
+        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с категориями](../../concepts/error-codes#categories)
       content:
         application/json:
           schema:

@@ -23,9 +23,7 @@ properties:
       replacement-field: statuses
     $ref: ./PromoOfferParticipationStatusFilterType.yaml
   statuses:
-    description: >-
-      Фильтр для товаров, которые могут участвовать в акции. Можно задать
-      несколько значений.
+    description: Фильтр для товаров, которые могут участвовать в акции. Можно задать несколько значений.
     type: array
     nullable: true
     uniqueItems: true

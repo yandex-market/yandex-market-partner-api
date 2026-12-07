@@ -36,17 +36,12 @@ post:
       period-duration: 1
   operationId: getBusinessSettings
   summary: Настройки кабинета
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/getBusinessSettings.md) %}
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/getBusinessSettings.md) %}
 
+    Возвращает информацию о настройках кабинета, идентификатор которого указан в запросе.
 
-    Возвращает информацию о настройках кабинета, идентификатор которого указан в
-    запросе.
-
-
-    {% include notitle [limit](../../_auto/method_limits/getBusinessSettings.md)
-    %}
+    {% include notitle [limit](../../_auto/method_limits/getBusinessSettings.md) %}
   parameters:
     - $ref: ../components/parameters/BusinessId.yaml
   responses:

@@ -31,28 +31,19 @@ post:
     - seller
   operationId: getLogisticPoints
   summary: Получение точек ПВЗ Маркета
-  description: >
-    {% include notitle [access](../../_auto/method_scopes/getLogisticPoints.md)
-    %}
-
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/getLogisticPoints.md) %}
 
     Возвращает список пунктов выдачи заказов Маркета.
 
-
-    Регулярно запрашивайте эту информацию, чтобы в системе магазина хранить
-    актуальные данные. Например, раз в день.
-
+    Регулярно запрашивайте эту информацию, чтобы в системе магазина хранить актуальные данные. Например, раз в день.
 
     **Пошаговые инструкции**
 
-
     * [Создать заказ LaaS](../../step-by-step/laas-order.md#create)
-
     * [Создать возврат LaaS](../../step-by-step/laas-return.md#create)
 
-
-    {% include notitle [limit](../../_auto/method_limits/getLogisticPoints.md)
-    %}
+    {% include notitle [limit](../../_auto/method_limits/getLogisticPoints.md) %}
   parameters:
     - $ref: ../components/parameters/BusinessId.yaml
     - $ref: ../components/parameters/AliasedPageToken.yaml

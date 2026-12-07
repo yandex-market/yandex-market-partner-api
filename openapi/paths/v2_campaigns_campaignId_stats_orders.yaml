@@ -44,9 +44,8 @@ post:
           schema:
             $ref: ../components/schemas/GetOrdersStatsResponse.yaml
     '400':
-      description: >
-        Запрос содержит неправильные данные. [Подробнее об ошибках в отчетах и
-        документах](../../concepts/error-codes#reports)
+      description: |
+        Запрос содержит неправильные данные. [Подробнее об ошибках в отчетах и документах](../../concepts/error-codes#reports)
       content:
         application/json:
           schema:

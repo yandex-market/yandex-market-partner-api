@@ -19,43 +19,28 @@ post:
     - seller
   operationId: cancelReturn
   summary: Отмена возврата
-  description: >
+  description: |
     {% include notitle [access](../../_auto/method_scopes/cancelReturn.md) %}
-
 
     Отменяет возврат.
 
-
-    Это можно сделать только до принятия в пункте выдачи (`"shipmentStatus":
-    "CREATED"`).
-
+    Это можно сделать только до принятия в пункте выдачи (`"shipmentStatus": "CREATED"`).
 
     {% note info "Возврат отменяется не мгновенно" %}
 
-
-    Отмена возврата применяется в течение нескольких минут и только в случае
-    успешного завершения операции. [Как проверить статус
-    операции](../../reference/operations/getOperations.md)
-
+    Отмена возврата применяется в течение нескольких минут и только в случае успешного завершения операции. [Как проверить статус операции](../../reference/operations/getOperations.md)
 
     {% endnote %}
-
 
     {% note tip "Используйте этот метод в подобных ситуациях" %}
 
-
-    Вы создали возврат, в котором указали 3 товара. Но покупатель передумал и
-    решил вернуть только 2. Отмените возврат и создайте новый.
-
+    Вы создали возврат, в котором указали 3 товара. Но покупатель передумал и решил вернуть только 2. Отмените возврат и создайте новый.
 
     {% endnote %}
 
-
     **Пошаговые инструкции**
 
-
     * [Отменить возврат LaaS](../../step-by-step/laas-return.md#cancel)
-
 
     {% include notitle [limit](../../_auto/method_limits/cancelReturn.md) %}
   parameters:
@@ -68,17 +53,12 @@ post:
           $ref: ../components/schemas/CancelReturnRequest.yaml
   responses:
     '200':
-      description: >
+      description: |
         Информация об операции по отмене возврата.
-
 
         {% note warning "Ответ `200` не значит, что возврат отменен" %}
 
-
-        При успешном выполнении запроса это произойдет через некоторое время.
-        [Как проверить статус
-        операции](../../reference/operations/getOperations.md)
-
+        При успешном выполнении запроса это произойдет через некоторое время. [Как проверить статус операции](../../reference/operations/getOperations.md)
 
         {% endnote %}
       content:

@@ -1,21 +1,12 @@
-description: >
+description: |
   Причина отказа:
 
-
-  * `ISSUE_WITH_THE_PRODUCT_WAS_NOT_CONFIRMED` — проблема с товаром не
-  подтвердилась.
-
+  * `ISSUE_WITH_THE_PRODUCT_WAS_NOT_CONFIRMED` — проблема с товаром не подтвердилась.
   * `MECHANICAL_DAMAGE` — есть механические повреждения товара.
-
   * `WARRANTY_PERIOD_HAS_EXPIRED` — истек гарантийный срок.
-
-  * `CONFIGURATION_OR_PACKAGING_COMPROMISED` — нарушена комплектация или
-  упаковка.
-
+  * `CONFIGURATION_OR_PACKAGING_COMPROMISED` — нарушена комплектация или упаковка.
   * `PRODUCT_APPEARANCE_COMPROMISED` — нарушен товарный вид.
-
   * `WARRANTY_TERMS_VIOLATED` — нарушены условия гарантии.
-
   * `DEVICE_ACTIVATED` — устройство активировано.
 type: string
 enum:

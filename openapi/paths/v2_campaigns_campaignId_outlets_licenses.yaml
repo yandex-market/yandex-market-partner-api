@@ -21,29 +21,21 @@ get:
       period-duration: 1
   operationId: getOutletLicenses
   summary: Информация о лицензиях для точек продаж
-  description: >
-    {% include notitle [access](../../_auto/method_scopes/getOutletLicenses.md)
-    %}
-
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/getOutletLicenses.md) %}
 
     Возвращает информацию о лицензиях для точек продаж.
 
-
-    {% include notitle [limit](../../_auto/method_limits/getOutletLicenses.md)
-    %}
+    {% include notitle [limit](../../_auto/method_limits/getOutletLicenses.md) %}
   parameters:
     - $ref: ../components/parameters/CampaignId.yaml
     - $ref: ../components/parameters/OutletIds.yaml
-    - description: >
+    - description: |
         Список идентификаторов лицензий, информацию о которых нужно получить.
 
+        Идентификаторы указываются через запятую. Идентификатор лицензии присваивается Маркетом. Не путайте его с номером, указанным на лицензии.
 
-        Идентификаторы указываются через запятую. Идентификатор лицензии
-        присваивается Маркетом. Не путайте его с номером, указанным на лицензии.
-
-
-        В запросе должен быть либо параметр `outletIds`, либо параметр `ids`.
-        Запрос с обоими параметрами или без них приведет к ошибке.
+        В запросе должен быть либо параметр `outletIds`, либо параметр `ids`. Запрос с обоими параметрами или без них приведет к ошибке.
       $ref: ../components/parameters/LicenseIds.yaml
   responses:
     '200':
@@ -86,24 +78,18 @@ delete:
       period-duration: 1
   operationId: deleteOutletLicenses
   summary: Удаление лицензий для точек продаж
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/deleteOutletLicenses.md) %}
-
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/deleteOutletLicenses.md) %}
 
     Удаляет информацию о лицензиях для точек продаж.
 
-
-    {% include notitle
-    [limit](../../_auto/method_limits/deleteOutletLicenses.md) %}
+    {% include notitle [limit](../../_auto/method_limits/deleteOutletLicenses.md) %}
   parameters:
     - $ref: ../components/parameters/CampaignId.yaml
-    - description: >
+    - description: |
         Список идентификаторов лицензий, информацию о которых нужно удалить.
 
-
-        Идентификаторы указываются через запятую. Идентификатор лицензии
-        присваивается Маркетом. Не путайте его с номером, указанным на лицензии.
+        Идентификаторы указываются через запятую. Идентификатор лицензии присваивается Маркетом. Не путайте его с номером, указанным на лицензии.
       $ref: ../components/parameters/DeleteLicenseIds.yaml
   responses:
     '200':
@@ -146,22 +132,14 @@ post:
       period-duration: 1
   operationId: updateOutletLicenses
   summary: Создание и изменение лицензий для точек продаж
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/updateOutletLicenses.md) %}
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/updateOutletLicenses.md) %}
 
+    Передает информацию о новых и существующих лицензиях для точек продаж. Поддерживаются только лицензии на розничную продажу алкоголя.
 
-    Передает информацию о новых и существующих лицензиях для точек продаж.
-    Поддерживаются только лицензии на розничную продажу алкоголя.
+    Чтобы размещать алкогольную продукцию на Маркете, надо также прислать гарантийное письмо (если вы еще не делали этого раньше) и правильно оформить предложения в прайс-листе. Далее информация о лицензиях проходит проверку.
 
-
-    Чтобы размещать алкогольную продукцию на Маркете, надо также прислать
-    гарантийное письмо (если вы еще не делали этого раньше) и правильно оформить
-    предложения в прайс-листе. Далее информация о лицензиях проходит проверку.
-
-
-    {% include notitle
-    [limit](../../_auto/method_limits/updateOutletLicenses.md) %}
+    {% include notitle [limit](../../_auto/method_limits/updateOutletLicenses.md) %}
   parameters:
     - $ref: ../components/parameters/CampaignId.yaml
   requestBody:

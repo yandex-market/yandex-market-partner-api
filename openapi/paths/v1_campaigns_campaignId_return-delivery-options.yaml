@@ -23,23 +23,16 @@ post:
     - seller
   operationId: getReturnDeliveryOptions
   summary: Получение подходящих для возврата пунктов выдачи
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/getReturnDeliveryOptions.md) %}
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/getReturnDeliveryOptions.md) %}
 
-
-    Возвращает список идентификаторов пунктов выдачи, которые могут принять
-    возврат указанных товаров.
-
+    Возвращает список идентификаторов пунктов выдачи, которые могут принять возврат указанных товаров.
 
     **Пошаговые инструкции**
 
-
     * [Создать возврат LaaS](../../step-by-step/laas-return.md#create)
 
-
-    {% include notitle
-    [limit](../../_auto/method_limits/getReturnDeliveryOptions.md) %}
+    {% include notitle [limit](../../_auto/method_limits/getReturnDeliveryOptions.md) %}
   parameters:
     - $ref: ../components/parameters/CampaignId.yaml
   requestBody:
@@ -50,17 +43,14 @@ post:
           $ref: ../components/schemas/GetReturnDeliveryOptionsRequest.yaml
   responses:
     '200':
-      description: >-
-        Информация о пунктах выдачи, которые могут принять возврат указанных
-        товаров.
+      description: Информация о пунктах выдачи, которые могут принять возврат указанных товаров.
       content:
         application/json:
           schema:
             $ref: ../components/schemas/GetReturnDeliveryOptionsResponse.yaml
     '400':
-      description: >
-        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с
-        заказами](../../concepts/error-codes#orders)
+      description: |
+        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с заказами](../../concepts/error-codes#orders)
       content:
         application/json:
           schema:

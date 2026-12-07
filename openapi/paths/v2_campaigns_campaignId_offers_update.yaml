@@ -24,24 +24,16 @@ post:
       period-duration: 1
   operationId: updateCampaignOffers
   summary: Изменение условий продажи товаров в магазине
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/updateCampaignOffers.md) %}
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/updateCampaignOffers.md) %}
 
-
-    Изменяет параметры размещения товаров в конкретном магазине: доступность
-    товара и применяемый НДС.
-
+    Изменяет параметры размещения товаров в конкретном магазине: доступность товара и применяемый НДС.
 
     **Пошаговые инструкции**
 
+    * [Добавить новые товары в каталог](../../step-by-step/assortment-add-goods.md#add)
 
-    * [Добавить новые товары в
-    каталог](../../step-by-step/assortment-add-goods.md#add)
-
-
-    {% include notitle
-    [limit](../../_auto/method_limits/updateCampaignOffers.md) %}
+    {% include notitle [limit](../../_auto/method_limits/updateCampaignOffers.md) %}
   parameters:
     - $ref: ../components/parameters/CampaignId.yaml
   requestBody:
@@ -52,17 +44,14 @@ post:
           $ref: ../components/schemas/UpdateCampaignOffersRequest.yaml
   responses:
     '200':
-      description: >-
-        Ответ `200` обозначает, что новые параметры получены Маркетом и скоро
-        вступят в силу.
+      description: Ответ `200` обозначает, что новые параметры получены Маркетом и скоро вступят в силу.
       content:
         application/json:
           schema:
             $ref: ../components/schemas/EmptyApiResponse.yaml
     '400':
-      description: >
-        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с
-        ценами](../../concepts/error-codes#prices)
+      description: |
+        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с ценами](../../concepts/error-codes#prices)
       content:
         application/json:
           schema:

@@ -9,9 +9,8 @@ properties:
     type: integer
     format: int64
   sizeCharts:
-    description: >
-      Размерные сетки и обмеры, которые можно использовать в таблицах размеров:
-      сначала сетки, затем обмеры.
+    description: |
+      Размерные сетки и обмеры, которые можно использовать в таблицах размеров: сначала сетки, затем обмеры.
     type: array
     items:
       $ref: ./SizeChartInfoDTO.yaml

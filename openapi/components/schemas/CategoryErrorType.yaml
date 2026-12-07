@@ -1,11 +1,8 @@
-description: >
+description: |
   Типы ошибок:
 
-
   * `UNKNOWN_CATEGORY` — указана неизвестная категория.
-
-  * `CATEGORY_IS_NOT_LEAF` — указана нелистовая категория. Укажите ту, которая
-  не имеет дочерних категорий.
+  * `CATEGORY_IS_NOT_LEAF` — указана нелистовая категория. Укажите ту, которая не имеет дочерних категорий.
 type: string
 enum:
   - UNKNOWN_CATEGORY

@@ -22,48 +22,30 @@ post:
       period-duration: 1
   operationId: updateExternalOrderId
   summary: Передача внешнего идентификатора заказа
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/updateExternalOrderId.md) %}
-
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/updateExternalOrderId.md) %}
 
     Передает Маркету идентификатор заказа в системе магазина.
 
-
     Его нельзя передавать:
 
-
     * больше одного раза;
-
     * после перехода заказа в статус `PROCESSING` с подстатусом `READY_TO_SHIP`.
 
-
-    Этот идентификатор отражается в документах отгрузки: акте приема-передачи,
-    листе сборки и ярлыках.
-
+    Этот идентификатор отражается в документах отгрузки: акте приема-передачи, листе сборки и ярлыках.
 
     {% note alert "В штрихкодах могут быть только символы ASCII" %}
 
-
-    Если во внешнем идентификаторе вы используете другие символы, на ярлыке в
-    штрихкоде будет отображаться идентификатор заказа Маркета.
-
+    Если во внешнем идентификаторе вы используете другие символы, на ярлыке в штрихкоде будет отображаться идентификатор заказа Маркета.
 
     {% endnote %}
 
-
     **Пошаговые инструкции**
 
+    * [Передать внешний идентификатор FBS-заказа](../../step-by-step/fbs.md#fulfillment)
+    * [Передать внешний идентификатор Экспресс-заказа](../../step-by-step/express.md#label)
 
-    * [Передать внешний идентификатор
-    FBS-заказа](../../step-by-step/fbs.md#fulfillment)
-
-    * [Передать внешний идентификатор
-    Экспресс-заказа](../../step-by-step/express.md#label)
-
-
-    {% include notitle
-    [limit](../../_auto/method_limits/updateExternalOrderId.md) %}
+    {% include notitle [limit](../../_auto/method_limits/updateExternalOrderId.md) %}
   parameters:
     - $ref: ../components/parameters/CampaignId.yaml
     - $ref: ../components/parameters/OrderId.yaml
@@ -81,9 +63,8 @@ post:
           schema:
             $ref: ../components/schemas/EmptyApiResponse.yaml
     '400':
-      description: >
-        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с
-        заказами](../../concepts/error-codes#orders)
+      description: |
+        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с заказами](../../concepts/error-codes#orders)
       content:
         application/json:
           schema:

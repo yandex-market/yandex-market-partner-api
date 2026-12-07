@@ -32,9 +32,7 @@ put:
           $ref: ../components/schemas/SetShipmentPalletsCountRequest.yaml
   responses:
     '200':
-      description: >-
-        Имеет значение только тип ответа. Если ответ `ОК`, количество упаковок
-        записано.
+      description: Имеет значение только тип ответа. Если ответ `ОК`, количество упаковок записано.
       content:
         application/json:
           schema:

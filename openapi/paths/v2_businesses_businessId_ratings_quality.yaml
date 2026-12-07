@@ -26,26 +26,18 @@ post:
       period-duration: 1
   operationId: getQualityRatings
   summary: Индекс качества магазинов
-  description: >
-    {% include notitle [access](../../_auto/method_scopes/getQualityRatings.md)
-    %}
-
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/getQualityRatings.md) %}
 
     Возвращает значение индекса качества магазинов и его составляющие.
 
-
-    Подробнее об индексе качества читайте [в Справке Маркета для
-    продавцов](https://yandex.ru/support2/marketplace/ru/quality/score/).
-
+    Подробнее об индексе качества читайте [в Справке Маркета для продавцов](https://yandex.ru/support2/marketplace/ru/quality/score/).
 
     **Пошаговые инструкции**
 
-
     * [Индекс качества](../../step-by-step/ratings.md)
 
-
-    {% include notitle [limit](../../_auto/method_limits/getQualityRatings.md)
-    %}
+    {% include notitle [limit](../../_auto/method_limits/getQualityRatings.md) %}
   parameters:
     - $ref: ../components/parameters/BusinessId.yaml
   requestBody:

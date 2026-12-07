@@ -41,9 +41,7 @@ properties:
     description: Данные о складе назначения.
     $ref: ./PartnerShipmentWarehouseDTO.yaml
   externalId:
-    description: >-
-      Идентификатор отгрузки в вашей системе. Если вы еще не передавали
-      идентификатор, вернется идентификатор из параметра `id`.
+    description: Идентификатор отгрузки в вашей системе. Если вы еще не передавали идентификатор, вернется идентификатор из параметра `id`.
     type: string
   deliveryService:
     description: Служба доставки.

@@ -22,24 +22,16 @@ post:
       period-duration: 1
   operationId: getSupplyRequests
   summary: Получение информации о заявках на поставку, вывоз и утилизацию
-  description: >
-    {% include notitle [access](../../_auto/method_scopes/getSupplyRequests.md)
-    %}
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/getSupplyRequests.md) %}
 
-
-    По указанным фильтрам возвращает заявки на поставку, вывоз и утилизацию, а
-    также информацию по ним.
-
+    По указанным фильтрам возвращает заявки на поставку, вывоз и утилизацию, а также информацию по ним.
 
     **Пошаговые инструкции**
 
+    * [Заявки на поставку товаров на склад, вывоз или утилизацию](../../step-by-step/supplies.md)
 
-    * [Заявки на поставку товаров на склад, вывоз или
-    утилизацию](../../step-by-step/supplies.md)
-
-
-    {% include notitle [limit](../../_auto/method_limits/getSupplyRequests.md)
-    %}
+    {% include notitle [limit](../../_auto/method_limits/getSupplyRequests.md) %}
   parameters:
     - $ref: ../components/parameters/CampaignId.yaml
     - $ref: ../components/parameters/AliasedPageToken.yaml

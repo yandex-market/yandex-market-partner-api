@@ -1,14 +1,10 @@
-description: >
+description: |
   Тип чата:
 
-
   * `ORDER` — по заказам.
-
   * `RETURN` — по возвратам (FBY, FBS и Экспресс).
 
-
-  Подробнее о чатах по заказам и возвратам читайте в [Справке Маркета для
-  продавцов](https://yandex.ru/support/marketplace/ru/orders/communication/about-orders).
+  Подробнее о чатах по заказам и возвратам читайте в [Справке Маркета для продавцов](https://yandex.ru/support/marketplace/ru/orders/communication/about-orders).
 type: string
 enum:
   - ORDER

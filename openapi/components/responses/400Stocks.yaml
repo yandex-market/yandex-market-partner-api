@@ -1,6 +1,5 @@
-description: >
-  Запрос содержит неправильные данные. [Подробнее об ошибках при работе с
-  остатками](../../concepts/error-codes#stocks)
+description: |
+  Запрос содержит неправильные данные. [Подробнее об ошибках при работе с остатками](../../concepts/error-codes#stocks)
 content:
   application/json:
     schema:

@@ -32,17 +32,14 @@ put:
           $ref: ../components/schemas/ProvideOrderItemIdentifiersRequest.yaml
   responses:
     '200':
-      description: >-
-        Ответ `200` обозначает, что коды успешно записались. Ответ содержит
-        краткие сведения о промаркированных товарах.
+      description: Ответ `200` обозначает, что коды успешно записались. Ответ содержит краткие сведения о промаркированных товарах.
       content:
         application/json:
           schema:
             $ref: ../components/schemas/ProvideOrderItemIdentifiersResponse.yaml
     '400':
-      description: >
-        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с
-        заказами](../../concepts/error-codes#orders)
+      description: |
+        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с заказами](../../concepts/error-codes#orders)
       content:
         application/json:
           schema:

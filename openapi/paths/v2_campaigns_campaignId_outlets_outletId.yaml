@@ -43,9 +43,8 @@ put:
           schema:
             $ref: ../components/schemas/EmptyApiResponse.yaml
     '400':
-      description: >
-        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с
-        точками продаж](../../concepts/error-codes#outlets)
+      description: |
+        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с точками продаж](../../concepts/error-codes#outlets)
       content:
         application/json:
           schema:

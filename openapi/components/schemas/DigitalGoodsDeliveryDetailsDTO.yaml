@@ -7,7 +7,5 @@ properties:
     description: Тип цифрового товара.
     $ref: ./DigitalGoodsDeliveryType.yaml
   steamLink:
-    description: >-
-      Ссылка на Steam-аккаунт покупателя. Передается только для типа
-      `STEAM_GIFT`.
+    description: Ссылка на Steam-аккаунт покупателя. Передается только для типа `STEAM_GIFT`.
     type: string

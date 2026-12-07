@@ -1,9 +1,7 @@
 type: object
-description: >
+description: |
   Модель для фильтрации и сортировки заявок на поставку.
-
-  Фильтры по `requestDateFrom` и `requestDateTo` отбирают заявки по
-  targetLocation->requestedDate и transitLocation->requestedDate.
+  Фильтры по `requestDateFrom` и `requestDateTo` отбирают заявки по targetLocation->requestedDate и transitLocation->requestedDate.
 properties:
   requestIds:
     type: array

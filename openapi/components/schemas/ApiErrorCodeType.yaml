@@ -1,7 +1,6 @@
 type: string
-description: >
-  Типизированный код ошибки. Описания возможных значений приведены в разделе
-  [Коды ошибок](../../concepts/error-codes.md).
+description: |
+  Типизированный код ошибки. Описания возможных значений приведены в разделе [Коды ошибок](../../concepts/error-codes.md).
 enum:
   - INVALID_FEED_ID
   - INVALID_WAREHOUSE_ID

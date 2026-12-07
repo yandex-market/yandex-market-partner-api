@@ -16,10 +16,8 @@ properties:
     description: Отчество.
     type: string
   type:
-    description: >
+    description: |
       Тип покупателя: физическое лицо или организация.
 
-
-      Только для FBS- и FBY-магазинов, которые размещают товары на витрине
-      [business.market.yandex.ru](https://business.market.yandex.ru).
+      Только для FBS- и FBY-магазинов, которые размещают товары на витрине [business.market.yandex.ru](https://business.market.yandex.ru).
     $ref: ./OrderBuyerType.yaml

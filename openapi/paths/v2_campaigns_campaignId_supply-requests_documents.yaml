@@ -21,23 +21,16 @@ post:
       period: hours
       period-duration: 1
   summary: Получение документов по заявке на поставку, вывоз или утилизацию
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/getSupplyRequestDocuments.md) %}
-
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/getSupplyRequestDocuments.md) %}
 
     Возвращает документы по заявке.
 
-
     **Пошаговые инструкции**
 
+    * [Заявки на поставку товаров на склад, вывоз или утилизацию](../../step-by-step/supplies.md)
 
-    * [Заявки на поставку товаров на склад, вывоз или
-    утилизацию](../../step-by-step/supplies.md)
-
-
-    {% include notitle
-    [limit](../../_auto/method_limits/getSupplyRequestDocuments.md) %}
+    {% include notitle [limit](../../_auto/method_limits/getSupplyRequestDocuments.md) %}
   operationId: getSupplyRequestDocuments
   parameters:
     - $ref: ../components/parameters/CampaignId.yaml

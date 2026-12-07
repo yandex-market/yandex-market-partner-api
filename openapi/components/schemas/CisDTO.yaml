@@ -12,19 +12,15 @@ properties:
   substatus:
     $ref: ./CisSubstatusType.yaml
   crptRequestId:
-    description: >
+    description: |
       **Только для модели LaaS**
 
-
-      Идентификатор запроса проверки кода маркировки в [ЦРПТ](https://crpt.ru/),
-      на основании которой принято решение о продаже товара.
+      Идентификатор запроса проверки кода маркировки в [ЦРПТ](https://crpt.ru/), на основании которой принято решение о продаже товара.
     type: string
   crptRequestDateTime:
-    description: >
+    description: |
       **Только для модели LaaS**
 
-
-      Время проверки кода маркировки в [ЦРПТ](https://crpt.ru/), на основании
-      которой принято решение о продаже товара.
+      Время проверки кода маркировки в [ЦРПТ](https://crpt.ru/), на основании которой принято решение о продаже товара.
     type: string
     format: date-time

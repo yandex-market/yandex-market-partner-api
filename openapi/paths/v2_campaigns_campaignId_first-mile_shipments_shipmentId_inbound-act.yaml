@@ -22,21 +22,14 @@ get:
       period-duration: 1
   operationId: downloadShipmentInboundAct
   summary: Получение фактического акта приема-передачи
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/downloadShipmentInboundAct.md) %}
-
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/downloadShipmentInboundAct.md) %}
 
     Возвращает фактический акт приема-передачи для заданной отгрузки.
 
+    Такой акт становится доступен спустя несколько часов после завершения отгрузки. Он может понадобиться, если после отгрузки обнаружатся расхождения.
 
-    Такой акт становится доступен спустя несколько часов после завершения
-    отгрузки. Он может понадобиться, если после отгрузки обнаружатся
-    расхождения.
-
-
-    {% include notitle
-    [limit](../../_auto/method_limits/downloadShipmentInboundAct.md) %}
+    {% include notitle [limit](../../_auto/method_limits/downloadShipmentInboundAct.md) %}
   parameters:
     - $ref: ../components/parameters/CampaignId.yaml
     - $ref: ../components/parameters/ShipmentId-3.yaml

@@ -1,9 +1,7 @@
-description: >
+description: |
   Данные, необходимые для генерации отчета.
 
-
-  В запросе обязательно должен быть либо `businessId`, либо `campaignId`, но не
-  оба сразу.
+  В запросе обязательно должен быть либо `businessId`, либо `campaignId`, но не оба сразу.
 type: object
 required:
   - dateFrom

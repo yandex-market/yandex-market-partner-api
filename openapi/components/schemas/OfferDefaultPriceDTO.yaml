@@ -1,6 +1,4 @@
-description: >-
-  Цена с указанием валюты, скидки и времени последнего обновления, а также
-  минимальная цена для попадания в акцию «Бестселлеры Маркета».
+description: Цена с указанием валюты, скидки и времени последнего обновления, а также минимальная цена для попадания в акцию «Бестселлеры Маркета».
 type: object
 properties:
   minimumForBestseller:
@@ -10,14 +8,10 @@ properties:
     maximum: 100000000
     exclusiveMinimum: true
   excludedFromBestsellers:
-    description: >
-      Признак того, что товар не попадает в акцию «Бестселлеры Маркета».
-      Подробнее об акции читайте [в Справке Маркета для
-      продавцов](https://yandex.ru/support2/marketplace/ru/marketing/promos/market/bestsellers).
+    description: |
+      Признак того, что товар не попадает в акцию «Бестселлеры Маркета». Подробнее об акции читайте [в Справке Маркета для продавцов](https://yandex.ru/support2/marketplace/ru/marketing/promos/market/bestsellers).
 
-
-      Если значение `true`, в ответе этого метода поле `minimumForBestseller`
-      отсутствует, даже если вы передали минимальную цену для товара.
+      Если значение `true`, в ответе этого метода поле `minimumForBestseller` отсутствует, даже если вы передали минимальную цену для товара.
     type: boolean
   value:
     description: Цена товара.

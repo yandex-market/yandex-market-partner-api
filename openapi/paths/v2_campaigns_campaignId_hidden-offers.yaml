@@ -52,9 +52,8 @@ post:
           schema:
             $ref: ../components/schemas/EmptyApiResponse.yaml
     '400':
-      description: >
-        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с
-        товарами](../../concepts/error-codes#offers)
+      description: |
+        Запрос содержит неправильные данные. [Подробнее об ошибках при работе с товарами](../../concepts/error-codes#offers)
       content:
         application/json:
           schema:
@@ -96,16 +95,12 @@ get:
       period-duration: 1
   operationId: getHiddenOffers
   summary: Информация о скрытых вами товарах
-  description: >
+  description: |
     {% include notitle [access](../../_auto/method_scopes/getHiddenOffers.md) %}
-
 
     Возвращает список скрытых вами товаров для заданного магазина.
 
-
-    В списке будут товары, скрытые любым способом — через API, с помощью
-    YML-фида, в кабинете и так далее.
-
+    В списке будут товары, скрытые любым способом — через API, с помощью YML-фида, в кабинете и так далее.
 
     {% include notitle [limit](../../_auto/method_limits/getHiddenOffers.md) %}
   parameters:

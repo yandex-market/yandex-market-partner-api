@@ -36,23 +36,14 @@ get:
       period-duration: 1
   operationId: searchRegionsByName
   summary: Поиск регионов по их имени
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/searchRegionsByName.md) %}
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/searchRegionsByName.md) %}
 
+    Возвращает информацию о регионе, удовлетворяющем заданным в запросе условиям поиска.
 
-    Возвращает информацию о регионе, удовлетворяющем заданным в запросе условиям
-    поиска.
+    Если найдено несколько регионов, удовлетворяющих условиям поиска, возвращается информация по каждому найденному региону (но не более десяти регионов) для возможности определения нужного региона по родительским регионам.
 
-
-    Если найдено несколько регионов, удовлетворяющих условиям поиска,
-    возвращается информация по каждому найденному региону (но не более десяти
-    регионов) для возможности определения нужного региона по родительским
-    регионам.
-
-
-    {% include notitle [limit](../../_auto/method_limits/searchRegionsByName.md)
-    %}
+    {% include notitle [limit](../../_auto/method_limits/searchRegionsByName.md) %}
   parameters:
     - $ref: ../components/parameters/RegionName.yaml
     - $ref: ../components/parameters/AliasedPageToken.yaml

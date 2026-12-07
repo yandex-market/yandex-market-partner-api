@@ -1,10 +1,7 @@
-description: >
+description: |
   Адрес доставки.
 
-
-  Указывается, если параметр `type` принимает значение `DELIVERY`, `POST` или
-  `PICKUP` (только для модели DBS). Если `type=PICKUP`, возвращается адрес
-  пункта выдачи.
+  Указывается, если параметр `type` принимает значение `DELIVERY`, `POST` или `PICKUP` (только для модели DBS). Если `type=PICKUP`, возвращается адрес пункта выдачи.
 type: object
 properties:
   country:

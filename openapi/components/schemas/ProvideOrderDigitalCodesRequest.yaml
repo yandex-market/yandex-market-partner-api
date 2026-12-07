@@ -4,12 +4,10 @@ required:
   - items
 properties:
   items:
-    description: >
+    description: |
       Список проданных товаров.
 
-
-      Для товара с одинаковым `id` передавайте один элемент и массив `codes` по
-      количеству ключей.
+      Для товара с одинаковым `id` передавайте один элемент и массив `codes` по количеству ключей.
     type: array
     minItems: 1
     maxItems: 100

@@ -26,9 +26,7 @@ properties:
     description: Описание характеристики.
     type: string
   recommendationTypes:
-    description: >-
-      Перечень возможных рекомендаций по заполнению карточки, к которым
-      относится данная характеристика.
+    description: Перечень возможных рекомендаций по заполнению карточки, к которым относится данная характеристика.
     type: array
     nullable: true
     minItems: 1
@@ -48,14 +46,10 @@ properties:
     description: Можно ли передать сразу несколько значений.
     type: boolean
   allowCustomValues:
-    description: >-
-      Можно ли передавать собственное значение, которого нет в списке вариантов
-      Маркета. Только для характеристик типа `ENUM`.
+    description: Можно ли передавать собственное значение, которого нет в списке вариантов Маркета. Только для характеристик типа `ENUM`.
     type: boolean
   values:
-    description: >-
-      Список допустимых значений параметра. Только для характеристик типа
-      `ENUM`.
+    description: Список допустимых значений параметра. Только для характеристик типа `ENUM`.
     type: array
     nullable: true
     minItems: 1
@@ -69,9 +63,7 @@ properties:
       - Для `TEXT` используется поле `maxLength`.
     $ref: ./ParameterValueConstraintsDTO.yaml
   valueRestrictions:
-    description: >-
-      Ограничения на значения, накладываемые другими характеристиками. Только
-      для характеристик типа `ENUM`.
+    description: Ограничения на значения, накладываемые другими характеристиками. Только для характеристик типа `ENUM`.
     type: array
     nullable: true
     minItems: 1

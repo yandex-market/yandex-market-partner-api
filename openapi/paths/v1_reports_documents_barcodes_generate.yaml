@@ -33,9 +33,8 @@ post:
           $ref: ../components/schemas/GenerateBarcodesReportRequest.yaml
   responses:
     '200':
-      description: >
-        В ответ приходит идентификатор, который позволяет узнавать статус
-        генерации и скачать готовый файл.
+      description: |
+        В ответ приходит идентификатор, который позволяет узнавать статус генерации и скачать готовый файл.
       content:
         application/json:
           schema:

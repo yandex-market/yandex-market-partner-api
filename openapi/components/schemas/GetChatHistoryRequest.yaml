@@ -3,9 +3,7 @@ description: |
 type: object
 properties:
   messageIdFrom:
-    description: >-
-      Идентификатор сообщения, начиная с которого нужно получить все последующие
-      сообщения.
+    description: Идентификатор сообщения, начиная с которого нужно получить все последующие сообщения.
     type: integer
     format: int64
     minimum: 1

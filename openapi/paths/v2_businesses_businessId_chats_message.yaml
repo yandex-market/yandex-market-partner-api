@@ -23,22 +23,16 @@ post:
       period-duration: 1
   operationId: sendMessageToChat
   summary: Отправка сообщения в чат
-  description: >
-    {% include notitle [access](../../_auto/method_scopes/sendMessageToChat.md)
-    %}
-
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/sendMessageToChat.md) %}
 
     Отправляет сообщение в чат с покупателем.
 
-
     **Пошаговые инструкции**
-
 
     * [Чаты с покупателями](../../step-by-step/chats.md)
 
-
-    {% include notitle [limit](../../_auto/method_limits/sendMessageToChat.md)
-    %}
+    {% include notitle [limit](../../_auto/method_limits/sendMessageToChat.md) %}
   parameters:
     - $ref: ../components/parameters/BusinessId.yaml
     - $ref: ../components/parameters/ChatId.yaml

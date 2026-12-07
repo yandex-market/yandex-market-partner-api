@@ -1,27 +1,20 @@
-description: >
-  Данные, необходимые для генерации отчета. Передавайте либо `businessId`, либо
-  `campaignId`/`campaignIds`, но не все сразу.
+description: |
+  Данные, необходимые для генерации отчета. Передавайте либо `businessId`, либо `campaignId`/`campaignIds`, но не все сразу.
 type: object
 properties:
   campaignId:
-    description: >
-      {% note warning "Для моделей DBS, FBS и Экспресс параметр скоро станет
-      недоступен" %}
+    description: |
+      {% note warning "Для моделей DBS, FBS и Экспресс параметр скоро станет недоступен" %}
 
-
-      Для получения информации об остатках на складе магазина передайте
-      `businessId` и идентификатор нужного магазина в `campaignIds`.
-
+      Для получения информации об остатках на складе магазина передайте `businessId` и идентификатор нужного магазина в `campaignIds`.
 
       {% endnote %}
     $ref: ./AuthorizationCampaignId.yaml
   businessId:
-    description: >
+    description: |
       **Только для моделей DBS, FBS и Экспресс**
 
-
-      Идентификатор кабинета, по магазинам которого нужно сформировать отчет
-      (кроме моделей FBY и LaaS).
+      Идентификатор кабинета, по магазинам которого нужно сформировать отчет (кроме моделей FBY и LaaS).
     $ref: ./AuthorizationBusinessId.yaml
   warehouseIds:
     description: "Фильтр по идентификаторам складов (только модели FBY и LaaS). Чтобы узнать идентификатор, воспользуйтесь запросом [GET\_v2/warehouses](../../reference/warehouses/getFulfillmentWarehouses.md)."
@@ -33,10 +26,8 @@ properties:
       type: integer
       format: int64
   reportDate:
-    description: >
-      Фильтр по дате (для моделей FBY и LaaS). В отчет попадут данные за
-      **предшествующий** дате день.
-
+    description: |
+      Фильтр по дате (для моделей FBY и LaaS). В отчет попадут данные за **предшествующий** дате день.
 
       Формат даты: `ГГГГ-ММ-ДД`.
     type: string

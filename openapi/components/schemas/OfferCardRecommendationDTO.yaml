@@ -23,9 +23,8 @@ properties:
     maximum: 100
     exclusiveMaximum: true
   remainingRatingPoints:
-    description: >
-      Максимальное количество баллов рейтинга карточки, которые можно получить
-      за выполнение рекомендаций.
+    description: |
+      Максимальное количество баллов рейтинга карточки, которые можно получить за выполнение рекомендаций.
     type: integer
     format: int32
     minimum: 1

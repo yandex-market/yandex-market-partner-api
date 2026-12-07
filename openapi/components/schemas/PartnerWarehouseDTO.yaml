@@ -19,10 +19,8 @@ properties:
     items:
       $ref: ./PartnerWarehouseModelDTO.yaml
   address:
-    description: >
+    description: |
       Адрес склада.
 
-
-      Возвращается, только если в запросе параметр `components` принимает
-      значение `ADDRESS`.
+      Возвращается, только если в запросе параметр `components` принимает значение `ADDRESS`.
     $ref: ./WarehouseAddressDTO.yaml

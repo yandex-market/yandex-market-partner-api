@@ -29,17 +29,12 @@ get:
     replacement-operation-id: getPricesByOfferIds
   operationId: getPrices
   summary: Список цен
-  description: >
+  description: |
     {% include notitle [access](../../_auto/method_scopes/getPrices.md) %}
 
+    Возвращает список цен, установленных вами на товары любым способом: например, через API или в файле с каталогом.
 
-    Возвращает список цен, установленных вами на товары любым способом:
-    например, через API или в файле с каталогом.
-
-
-    Способы установки цен описаны [в Справке Маркета для
-    продавцов](https://yandex.ru/support/marketplace/assortment/operations/prices.html).
-
+    Способы установки цен описаны [в Справке Маркета для продавцов](https://yandex.ru/support/marketplace/assortment/operations/prices.html).
 
     {% include notitle [limit](../../_auto/method_limits/getPrices.md) %}
   deprecated: true

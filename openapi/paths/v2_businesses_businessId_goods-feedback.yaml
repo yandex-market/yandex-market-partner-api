@@ -24,46 +24,28 @@ post:
       period-duration: 1
   operationId: getGoodsFeedbacks
   summary: Получение отзывов о товарах продавца
-  description: >
-    {% include notitle [access](../../_auto/method_scopes/getGoodsFeedbacks.md)
-    %}
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/getGoodsFeedbacks.md) %}
 
-
-    Возвращает отзывы о товарах продавца по указанным фильтрам. **Исключение:**
-    отзывы, которые удалили покупатели или Маркет.
-
+    Возвращает отзывы о товарах продавца по указанным фильтрам. **Исключение:** отзывы, которые удалили покупатели или Маркет.
 
     {% note tip "Вы также можете настроить API-уведомления" %}
 
-
-    Маркет отправит вам
-    [запрос](../../push-notifications/reference/sendNotification.md), когда
-    появится новый отзыв. А полную информацию о нем можно получить с помощью
-    этого метода.
-
+    Маркет отправит вам [запрос](../../push-notifications/reference/sendNotification.md), когда появится новый отзыв. А полную информацию о нем можно получить с помощью этого метода.
 
     [{#T}](../../push-notifications/index.md)
 
-
     {% endnote %}
-
 
     Результаты возвращаются постранично.
 
-
-    Отзывы расположены в порядке публикации, поэтому вы можете передавать
-    определенный идентификатор страницы в `pageToken`, если вы получали его
-    ранее.
-
+    Отзывы расположены в порядке публикации, поэтому вы можете передавать определенный идентификатор страницы в `pageToken`, если вы получали его ранее.
 
     **Пошаговые инструкции**
 
-
     * [Отзывы о товарах](../../step-by-step/goods-feedback.md)
 
-
-    {% include notitle [limit](../../_auto/method_limits/getGoodsFeedbacks.md)
-    %}
+    {% include notitle [limit](../../_auto/method_limits/getGoodsFeedbacks.md) %}
   parameters:
     - $ref: ../components/parameters/BusinessId.yaml
     - $ref: ../components/parameters/AliasedPageToken.yaml

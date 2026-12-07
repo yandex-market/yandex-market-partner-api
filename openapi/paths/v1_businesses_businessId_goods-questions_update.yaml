@@ -23,22 +23,16 @@ post:
       period-duration: 1
   operationId: updateGoodsQuestionTextEntity
   summary: Создание, изменение и удаление ответа или комментария
-  description: >
-    {% include notitle
-    [access](../../_auto/method_scopes/updateGoodsQuestionTextEntity.md) %}
-
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/updateGoodsQuestionTextEntity.md) %}
 
     Создание, изменение и удаление ответа или комментария.
 
-
     **Пошаговые инструкции**
-
 
     * [Вопросы и ответы о товарах](../../step-by-step/goods-questions.md)
 
-
-    {% include notitle
-    [limit](../../_auto/method_limits/updateGoodsQuestionTextEntity.md) %}
+    {% include notitle [limit](../../_auto/method_limits/updateGoodsQuestionTextEntity.md) %}
   parameters:
     - $ref: ../components/parameters/BusinessId.yaml
   requestBody:
@@ -49,20 +43,17 @@ post:
           $ref: ../components/schemas/UpdateGoodsQuestionTextEntityRequest.yaml
   responses:
     '200':
-      description: >
+      description: |
         Информация о созданном ответе или комментарии.
 
-
-        Возвращается только при операции создания (`operationType` = `CREATE`).
-        При обновлении и удалении возвращается пустой ответ.
+        Возвращается только при операции создания (`operationType` = `CREATE`). При обновлении и удалении возвращается пустой ответ.
       content:
         application/json:
           schema:
             $ref: ../components/schemas/UpdateGoodsQuestionTextEntityResponse.yaml
     '400':
-      description: >
-        Запрос содержит неправильные данные. [Подробнее об
-        ошибке](../../concepts/error-codes.md#questions)
+      description: |
+        Запрос содержит неправильные данные. [Подробнее об ошибке](../../concepts/error-codes.md#questions)
       content:
         application/json:
           schema:
