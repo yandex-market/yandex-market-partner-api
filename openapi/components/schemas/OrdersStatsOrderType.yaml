@@ -1,0 +1,17 @@
+description: |
+  Тип заказа для позиции товара:
+
+  * `PERSON` — Продажа физлицу
+  * `BUSINESS` — Продажа бизнесу
+  * `EXTERNAL_PERSON` — Продажи физлицам в других сервисах Яндекса
+  * `EXTERNAL_BUSINESS` — Продажи бизнесу в других сервисах Яндекса
+  * `EXPROPRIATION` — Продажа бизнесу Маркетом
+
+  Тип заказа указывается отдельно для каждой позиции.
+type: string
+enum:
+  - PERSON
+  - BUSINESS
+  - EXTERNAL_PERSON
+  - EXTERNAL_BUSINESS
+  - EXPROPRIATION

@@ -24,6 +24,9 @@ properties:
     $ref: ./MarketSku.yaml
   shopSku:
     $ref: ./ShopSku.yaml
+  orderType:
+    description: Тип заказа для позиции товара.
+    $ref: ./OrdersStatsOrderType.yaml
   count:
     description: |
       Количество единиц товара или услуги магазина с учетом удаленных или отмененных единиц.
