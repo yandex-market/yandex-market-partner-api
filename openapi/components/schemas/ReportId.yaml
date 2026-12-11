@@ -2,3 +2,4 @@ description: Идентификатор отчета или документа, 
 type: string
 minLength: 1
 maxLength: 255
+pattern: ^[A-Za-z0-9_-]+$
