@@ -2,7 +2,6 @@ description: Информация о заказе.
 type: object
 required:
   - orderId
-  - campaignId
   - status
   - substatus
   - creationDate
