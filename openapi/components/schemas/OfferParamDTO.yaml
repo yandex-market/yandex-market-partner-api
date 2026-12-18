@@ -5,7 +5,7 @@ description: |
 
   {% cut "Пример" %}
 
-  ```json translate=no
+  ~~~json translate=no
   "params": [
     {
       "name": "Цвет для фильтра",
@@ -16,7 +16,7 @@ description: |
       "value": "Желтый"
     }
   ]
-  ```
+  ~~~
 
   {% endcut %}
 type: object
