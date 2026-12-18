@@ -1,4 +1,9 @@
 get:
+  deprecated: true
+  x-deprecation-config:
+    degradation-start-date: '2027-03-01'
+    shutdown-date: '2027-04-01'
+    replacement-operation-id: getBusinessReportInfo
   tags:
     - reports
     - fby
@@ -37,24 +42,13 @@ get:
       period-duration: 1
   operationId: getReportInfo
   summary: Получение заданного отчета или документа
-  description: |
-    {% include notitle [access](../../_auto/method_scopes/getReportInfo.md) %}
-
-    Возвращает статус генерации заданного отчета или документа и, если он готов, ссылку для скачивания.
-
-    Чтобы воспользоваться этим запросом, вначале нужно запустить генерацию отчета или документа.
-
-    **Пошаговые инструкции**
-
-    * [Проверить готовность отчёта или документа](../../step-by-step/reports.md#status)
-
-    {% include notitle [limit](../../_auto/method_limits/getReportInfo.md) %}
+  description: "{% include notitle [access](../../_auto/method_scopes/getReportInfo.md) %}\n\nВозвращает статус генерации заданного отчета или документа и ссылку для скачивания, если она доступна.\n\nВместо этого метода используйте [POST\_v3/businesses/{businessId}/reports/info](../../reference/reports/getBusinessReportInfo.md).\n\nЧтобы воспользоваться этим запросом, вначале нужно запустить генерацию отчета или документа.\n\n**Пошаговые инструкции**\n\n* [Проверить готовность отчёта или документа](../../step-by-step/reports.md#status)\n\n{% include notitle [limit](../../_auto/method_limits/getReportInfo.md) %}\n"
   parameters:
     - $ref: ../components/parameters/ReportId.yaml
     - $ref: ../components/parameters/SourceType.yaml
   responses:
     '200':
-      description: "Статус генерации отчета или документа и ссылка, если она уже есть.\n\n{% note tip \"Статус генерации `FAILED` или `NO_DATA`\" %}\n\nПроверьте корректность запроса на генерацию. Например, верно ли указан идентификатор кампании, период или номер платежного поручения.\n\n{% endnote %}\n\n\_\n"
+      description: "Статус генерации отчета или документа и ссылка, если она уже есть.\n\n{% note tip \"Ошибка генерации или отсутствие данных\" %}\n\nЕсли `result.status` равен `FAILED` или `result.subStatus` равен `NO_DATA`, проверьте запрос на генерацию. Например, проверьте идентификатор магазина, период или номер платежного поручения.\n\n{% endnote %}\n\n\_\n"
       content:
         application/json:
           schema:

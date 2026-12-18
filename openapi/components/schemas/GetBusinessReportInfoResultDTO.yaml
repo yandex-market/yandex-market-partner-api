@@ -1,0 +1,10 @@
+description: Результаты получения информации об отчетах и документах.
+type: object
+required:
+  - reports
+properties:
+  reports:
+    description: По одному элементу на каждый уникальный идентификатор из запроса. Порядок произвольный.
+    type: array
+    items:
+      $ref: ./BusinessReportInfoResultDTO.yaml

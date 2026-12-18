@@ -1,0 +1,94 @@
+post:
+  tags:
+    - reports
+    - fby
+    - dbs
+    - fbs
+    - express
+    - laas
+  x-auth-scopes:
+    - all-methods
+    - all-methods:read-only
+    - settings-management
+    - finance-and-accounting
+    - offers-and-cards-management
+    - offers-and-cards-management:read-only
+    - pricing
+    - pricing:read-only
+    - inventory-and-order-processing
+    - inventory-and-order-processing:read-only
+    - promotion
+    - promotion:read-only
+    - communication
+    - supplies-management:read-only
+  x-allowed:
+    - seller
+    - urbanads
+    - market-yandex-go
+  x-resource-limit-config:
+    path: resp
+    none:
+      amount: 100
+      period: minutes
+      period-duration: 1
+    medium:
+      amount: 100
+      period: minutes
+      period-duration: 1
+  operationId: getBusinessReportInfo
+  summary: Получение информации об отчетах и документах кабинета
+  description: |
+    {% include notitle [access](../../_auto/method_scopes/getBusinessReportInfo.md) %}
+
+    Возвращает статус генерации каждого запрошенного отчета или документа и ссылку для скачивания, если она доступна.
+
+    Для каждого уникального идентификатора вы получите либо результат генерации, либо ошибку. Порядок элементов в ответе может отличаться от порядка запроса.
+
+    Сначала запустите генерацию отчета или документа.
+
+    {% include notitle [examples](../../_includes/common/get-business-report-info-example.md) %}
+
+    [Как заказать отчет или документ](../../step-by-step/reports.md#generate)
+
+    {% include notitle [limit](../../_auto/method_limits/getBusinessReportInfo.md) %}
+  parameters:
+    - $ref: ../components/parameters/BusinessId.yaml
+    - $ref: ../components/parameters/SourceType.yaml
+  requestBody:
+    required: true
+    content:
+      application/json:
+        schema:
+          $ref: ../components/schemas/GetBusinessReportInfoRequest.yaml
+  responses:
+    '200':
+      description: |
+        Результаты получения информации об отчетах и документах.
+
+        {% note tip "Ошибка генерации или отсутствие данных" %}
+
+        Если `result.reports[].report.status` равен `FAILED` или `result.reports[].report.subStatus` равен `NO_DATA`, проверьте запрос на генерацию. Например, проверьте идентификатор магазина, период или номер платежного поручения.
+
+        {% endnote %}
+
+        {% note tip "Отчет или документ не найден" %}
+
+        Если вы получили ошибку `NOT_FOUND`, проверьте, что передали идентификатор, полученный при запуске генерации отчета или документа. Убедитесь, что отчет или документ относится к кабинету, указанному в запросе.
+
+        {% endnote %}
+      content:
+        application/json:
+          schema:
+            $ref: ../components/schemas/GetBusinessReportInfoResponse.yaml
+    '400':
+      $ref: ../components/responses/400Typed.yaml
+    '401':
+      $ref: ../components/responses/401Typed.yaml
+    '403':
+      $ref: ../components/responses/403Typed.yaml
+    '404':
+      $ref: ../components/responses/404Typed.yaml
+    '420':
+      $ref: ../components/responses/420Typed.yaml
+    '500':
+      $ref: ../components/responses/500Typed.yaml

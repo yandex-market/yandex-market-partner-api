@@ -199,6 +199,8 @@ paths:
     $ref: paths/v2_campaigns_campaignId_stats_skus.yaml
   /v2/reports/info/{reportId}:
     $ref: paths/v2_reports_info_reportId.yaml
+  /v3/businesses/{businessId}/reports/info:
+    $ref: paths/v3_businesses_businessId_reports_info.yaml
   /v2/reports/united-netting/generate:
     $ref: paths/v2_reports_united-netting_generate.yaml
   /v2/reports/united-marketplace-services/generate:

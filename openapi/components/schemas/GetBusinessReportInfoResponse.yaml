@@ -1,0 +1,9 @@
+description: Ответ на запрос информации об отчетах и документах.
+type: object
+allOf:
+  - $ref: ./ApiResponse.yaml
+  - required:
+      - result
+    properties:
+      result:
+        $ref: ./GetBusinessReportInfoResultDTO.yaml

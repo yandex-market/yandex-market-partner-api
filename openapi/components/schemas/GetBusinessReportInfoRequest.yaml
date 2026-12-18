@@ -1,0 +1,13 @@
+description: Данные для получения информации об отчетах и документах.
+type: object
+required:
+  - reportIds
+properties:
+  reportIds:
+    description: Уникальные идентификаторы отчетов и документов.
+    type: array
+    minItems: 1
+    maxItems: 20
+    uniqueItems: true
+    items:
+      $ref: ./ReportId.yaml

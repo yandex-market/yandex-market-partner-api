@@ -1,0 +1,11 @@
+description: Содержит информацию об отчете или ошибку. Присутствует ровно одно из полей `report` и `error`.
+type: object
+required:
+  - reportId
+properties:
+  reportId:
+    $ref: ./ReportId.yaml
+  report:
+    $ref: ./ReportInfoDTO.yaml
+  error:
+    $ref: ./ApiTypedErrorDTO.yaml
