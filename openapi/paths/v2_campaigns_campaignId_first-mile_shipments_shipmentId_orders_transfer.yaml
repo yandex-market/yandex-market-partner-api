@@ -60,14 +60,14 @@ post:
             $ref: ../components/schemas/EmptyApiResponse.yaml
     '400':
       description: "Ошибка 400 обозначает, что в переданном вами списке заказов что-то не так — например, не все они относятся к заданной отгрузке. В сообщении об ошибке будут все подробности.\n\n{% note warning \"Частичное выполнение запроса невозможно\" %}\n\nЕсли в списке есть хотя бы один проблемный идентификатор, не будет перенесен ни один заказ из списка.\n\n{% endnote %}\n\n\_\n"
-      $ref: ../components/responses/400.yaml
+      $ref: ../components/responses/400Typed.yaml
     '401':
-      $ref: ../components/responses/401.yaml
+      $ref: ../components/responses/401Typed.yaml
     '403':
-      $ref: ../components/responses/403.yaml
+      $ref: ../components/responses/403Typed.yaml
     '404':
-      $ref: ../components/responses/404.yaml
+      $ref: ../components/responses/404Typed.yaml
     '420':
-      $ref: ../components/responses/420.yaml
+      $ref: ../components/responses/420Typed.yaml
     '500':
-      $ref: ../components/responses/500.yaml
+      $ref: ../components/responses/500Typed.yaml

@@ -1,4 +1,0 @@
-description: Ошибка в данных переданных от клиента.
-type: object
-allOf:
-  - $ref: ./ApiErrorResponse.yaml

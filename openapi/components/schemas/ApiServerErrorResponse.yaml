@@ -1,4 +1,0 @@
-description: Внутренняя ошибка сервера.
-type: object
-allOf:
-  - $ref: ./ApiErrorResponse.yaml

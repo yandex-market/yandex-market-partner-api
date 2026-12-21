@@ -2,4 +2,4 @@ description: К ресурсу нельзя применить указанны�
 content:
   application/json:
     schema:
-      $ref: ../schemas/ApiLockedErrorResponse.yaml
+      $ref: ../schemas/ApiTypedLockedErrorResponse.yaml
