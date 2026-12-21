@@ -2,7 +2,6 @@ description: Адрес склада.
 type: object
 required:
   - city
-  - gps
 properties:
   city:
     description: Город.
@@ -25,4 +24,5 @@ properties:
     type: string
     maxLength: 16
   gps:
+    description: GPS-координаты склада. Может отсутствовать, если координаты неизвестны.
     $ref: ./GpsDTO.yaml
