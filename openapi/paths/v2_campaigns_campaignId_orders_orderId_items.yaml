@@ -2,6 +2,7 @@ put:
   tags:
     - orders
     - dbs
+    - trai
   x-auth-scopes:
     - all-methods
     - inventory-and-order-processing

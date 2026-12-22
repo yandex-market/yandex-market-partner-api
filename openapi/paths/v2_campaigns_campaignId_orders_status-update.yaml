@@ -5,6 +5,7 @@ post:
     - dbs
     - laas
     - express
+    - trai
   x-auth-scopes:
     - all-methods
     - inventory-and-order-processing

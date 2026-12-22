@@ -6,6 +6,7 @@ post:
     - fby
     - express
     - laas
+    - trai
   x-auth-scopes:
     - all-methods
     - all-methods:read-only
