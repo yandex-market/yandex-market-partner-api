@@ -1,4 +1,5 @@
 post:
+  deprecated: true
   tags:
     - reports
     - fby
@@ -23,9 +24,12 @@ post:
       amount: 1
       period: minutes
       period-duration: 1
+  x-deprecation-config:
+    degradation-start-date: '2027-01-11'
+    shutdown-date: '2027-02-08'
   operationId: generateSalesGeographyReport
   summary: Отчет по географии продаж
-  description: "{% include notitle [access](../../_auto/method_scopes/generateSalesGeographyReport.md) %}\n\nЗапускает генерацию отчета по географии продаж. [Что это за отчет](https://yandex.ru/support/marketplace/ru/analytics/sales-geography)\n\nУзнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [POST\_v3/businesses/{businessId}/reports/info](../../reference/reports/getBusinessReportInfo.md).\n\n{% include notitle [reports](../../_auto/reports/locality/locality_offers_report_v2.md) %}\n\n{% include notitle [tariff-period](../../_includes/common/report-data-period-400-days.md) %}\n\n**Пошаговые инструкции**\n\n* [Заказать отчёт или документ](../../step-by-step/reports.md#generate)\n\n{% include notitle [limit](../../_auto/method_limits/generateSalesGeographyReport.md) %}\n"
+  description: "{% include notitle [access](../../_auto/method_scopes/generateSalesGeographyReport.md) %}\n\n{% note warning \"Метод устарел\" %}\n\nОтчет по географии продаж больше не содержит данных. Удалите вызов этого метода из интеграции.\nС 11 января 2027 года доля запросов, которые возвращают ошибку 403, будет увеличиваться.\nС 8 февраля 2027 года метод перестанет принимать запросы на генерацию отчета.\n\n{% endnote %}\n\nЗапускает генерацию отчета по географии продаж.\n\nУзнать статус ранее запрошенного отчета и получить ссылку на готовый файл можно в течение срока его хранения.\nДля этого используйте [POST\_v3/businesses/{businessId}/reports/info](../../reference/reports/getBusinessReportInfo.md).\n\n{% include notitle [reports](../../_auto/reports/locality/locality_offers_report_v2.md) %}\n\n{% include notitle [tariff-period](../../_includes/common/report-data-period-400-days.md) %}\n\n{% include notitle [limit](../../_auto/method_limits/generateSalesGeographyReport.md) %}\n"
   parameters:
     - $ref: ../components/parameters/ReportFormat.yaml
   requestBody:
