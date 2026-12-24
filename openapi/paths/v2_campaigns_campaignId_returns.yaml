@@ -111,44 +111,6 @@ get:
       schema:
         type: string
         format: date
-    - description: |
-        {% note warning "Параметр устарел и будет отключен 12.10.2026." %}
-
-        Вместо него используйте `fromDate`.
-
-        {% endnote %}
-
-        Начальная дата для фильтрации невыкупов или возвратов по дате обновления.
-      deprecated: true
-      x-deprecation-config:
-        shutdown-date: '2026-10-12'
-        replacement-field: fromDate
-      in: query
-      name: from_date
-      required: false
-      example: '2022-10-31'
-      schema:
-        type: string
-        format: date
-    - description: |
-        {% note warning "Параметр устарел и будет отключен 12.10.2026." %}
-
-        Вместо него используйте `toDate`.
-
-        {% endnote %}
-
-        Конечная дата для фильтрации невыкупов или возвратов по дате обновления.
-      deprecated: true
-      x-deprecation-config:
-        shutdown-date: '2026-10-12'
-        replacement-field: toDate
-      in: query
-      name: to_date
-      required: false
-      example: '2022-11-30'
-      schema:
-        type: string
-        format: date
   responses:
     '200':
       description: Постраничные невыкупы или возвраты магазина.
