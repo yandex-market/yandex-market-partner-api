@@ -8,7 +8,7 @@ properties:
     description: Услуга Маркета.
     $ref: ./CalculatedTariffType.yaml
   amount:
-    description: Стоимость услуги в рублях.
+    description: Стоимость услуги. Валюта указана в `currency`.
     type: number
   currency:
     description: Валюта, в которой рассчитывается услуга.

@@ -1,12 +1,11 @@
 description: |
-  Частота выплат:
+  Для магазинов в России доступны только выплаты каждый день (`DAILY`) или раз в неделю (`WEEKLY`). Для еженедельных выплат укажите отсрочку в параметре `paymentDelayWeeks`.
 
-  * `DAILY` — ежедневно.
-  * `WEEKLY` — раз в неделю.
-  * `BIWEEKLY` — раз в две недели.
-  * `MONTHLY` — раз в месяц.
+  Если продаете товары из-за рубежа в Россию по модели `FBS` или `FBY`, укажите `WEEKLY` и отсрочку в 1, 2 или 4 недели.
 
-  Подробнее о графике выплат читайте [в Справке Маркета для продавцов](https://yandex.ru/support/marketplace/introduction/rates/acquiring.html).
+  На Market Yandex Go в Узбекистане выплаты доступны без отсрочки. Кроме `DAILY` и `WEEKLY` можно выбрать выплаты раз в 2 недели (`BIWEEKLY`) или раз в месяц (`MONTHLY`).
+
+  [Как график выплат влияет на стоимость перевода платежей](https://yandex.ru/support/marketplace/ru/introduction/rates/acquiring.html).
 type: string
 enum:
   - DAILY

@@ -15,7 +15,7 @@ properties:
     minimum: 0
     exclusiveMinimum: true
   price:
-    description: Цена товара в рублях.
+    description: Цена товара в валюте расчета.
     type: number
     minimum: 0
     exclusiveMinimum: true
