@@ -2,7 +2,7 @@ description: Параметры для расчета стоимости усл�
 type: object
 properties:
   campaignId:
-    $ref: ./CampaignId.yaml
+    $ref: ./AuthorizationCampaignId.yaml
   sellingProgram:
     description: |
       Модель работы.

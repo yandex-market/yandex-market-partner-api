@@ -4,6 +4,7 @@ description: |
   Указывается, если нужно вернуть все склады Маркета, которые привязаны к определенной кампании магазина.
 name: campaignId
 in: query
+x-campaign-id: true
 required: false
 schema:
   $ref: ../schemas/CampaignId.yaml

@@ -1,6 +1,7 @@
 description: "Идентификатор кабинета. Чтобы его узнать, воспользуйтесь запросом [GET\_v2/campaigns](../../reference/campaigns/getCampaigns.md).\n\nПередайте параметр, чтобы получить характеристики, которые являются особенностями варианта товара в данном кабинете.\n"
 name: businessId
 in: query
+x-business-id: true
 required: false
 schema:
   type: integer
