@@ -20,13 +20,3 @@ properties:
     minItems: 1
     items:
       $ref: ./BidRecommendationItemDTO.yaml
-  priceRecommendations:
-    description: "{% note warning \"Параметр устарел и будет отключен 12.10.2026.\" %}\n\n\_\n\n{% endnote %}\n\nРекомендованные цены.\n"
-    deprecated: true
-    x-deprecation-config:
-      shutdown-date: '2026-10-12'
-    type: array
-    nullable: true
-    minItems: 1
-    items:
-      $ref: ./PriceRecommendationItemDTO.yaml
